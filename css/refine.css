@@ -1,0 +1,184 @@
+/* ============================================================
+   REFINE LAYER (v80) — Modern-standard polish, 2026
+   Loaded AFTER styles.css. Calms & sharpens the existing design:
+   cleaner hero, premium stat + developer cards, refined listings,
+   tighter rhythm, less visual noise. Navy & gold brand preserved.
+   Reduced-motion safe. No content/data changes.
+   ============================================================ */
+
+:root{
+  --ink: #16335f;            /* deeper, cleaner navy for headings */
+  --gold-soft: #DCC39A;
+  --ring: 0 0 0 1px rgba(201,169,110,.45);
+  --card-grad: linear-gradient(170deg,#ffffff 0%,#fbf9f5 100%);
+}
+
+/* ---------- Global rhythm: trim oversized air ---------- */
+.section{ padding-block: clamp(3.75rem, 7.5vw, 6.75rem); }
+.section__head{ margin-bottom: clamp(2rem, 4vw, 3.25rem); }
+
+/* Cleaner section titles */
+.section__title{ color: var(--ink); letter-spacing:-0.015em; }
+
+/* ---------- Calm the background noise ---------- */
+/* Near-solid overlays so stock backdrops become a whisper of texture, not mud */
+.services.section--beige{
+  background-image:
+    linear-gradient(180deg, rgba(250,247,243,.955) 0%, rgba(244,239,232,.975) 100%),
+    url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=85&w=2400&auto=format&fit=crop') !important;
+}
+.consult.section--beige{
+  background-image:
+    linear-gradient(180deg, rgba(250,247,243,.955) 0%, rgba(244,239,232,.98) 100%),
+    url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=85&w=2400&auto=format&fit=crop') !important;
+}
+.devs.section{
+  background-image:
+    linear-gradient(180deg, rgba(255,255,255,.955) 0%, rgba(252,250,246,.975) 100%),
+    url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=85&w=2400&auto=format&fit=crop') !important;
+}
+/* Stop the sweeping "sheen" bars — they read as cheap */
+.services.section--beige::after,
+.intel.section::after,
+.devs.section::after{ display:none !important; }
+/* Eyebrow dot: stop the perpetual pulse, keep it as a calm marker */
+.eyebrow::after{ animation:none !important; opacity:.55; }
+/* Trust marquee names a touch calmer */
+.trust__logo b{ font-weight:600 !important; }
+
+/* ============================================================
+   HERO — cleaner, richer, more premium
+   ============================================================ */
+/* Replace pink/lilac wash with a quiet champagne→white→cream */
+.hero{
+  background: linear-gradient(180deg,#F7EFE4 0%,#FBF6EF 14%,#FFFFFF 42%,var(--beige) 74%,var(--cream) 100%) !important;
+}
+/* Deepen legibility on the text side + add elegant depth behind the portrait */
+.hero__bg{
+  background-image:
+    linear-gradient(180deg, rgba(255,255,255,.30) 0%, rgba(255,255,255,.04) 34%, rgba(250,247,243,.22) 72%, rgba(250,247,243,.98) 100%),
+    linear-gradient(90deg, rgba(255,255,255,.96) 0%, rgba(255,255,255,.82) 32%, rgba(255,255,255,.30) 60%, rgba(255,255,255,.08) 100%),
+    url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=90&w=2600&auto=format&fit=crop') !important;
+  filter: saturate(1.05) contrast(1.08) brightness(1.02) !important;
+}
+/* Quiet, warm-gold glow only (remove the scattered pink/blue radials) */
+.hero__overlay{
+  background:
+    radial-gradient(90% 70% at 82% 38%, rgba(201,169,110,.16), transparent 58%),
+    radial-gradient(60% 50% at 50% 104%, rgba(22,51,95,.10), transparent 60%) !important;
+}
+.hero__title{ color: var(--ink) !important; letter-spacing:-0.02em; }
+.hero__subtitle{ color:#334e7a; }
+
+/* Service pills — crisper */
+.hero__services li{
+  background: rgba(255,255,255,.72);
+  border:1px solid rgba(22,51,95,.14);
+  backdrop-filter: blur(4px);
+  color:#2a456f;
+}
+
+/* ---------- Hero stat cards: premium + fix "AED 180M+" wrap ---------- */
+.hero__stats{ gap:.8rem; max-width:470px; }
+.hero__stats .glass-card{
+  background: var(--card-grad) !important;
+  border:1px solid rgba(22,51,95,.08) !important;
+  border-top:2px solid var(--gold) !important;
+  border-radius:14px !important;
+  box-shadow: 0 18px 40px -26px rgba(22,51,95,.45) !important;
+  padding:1rem .8rem !important; gap:.25rem !important;
+}
+.hero__stats .glass-card__value{
+  color: var(--ink) !important; font-weight:700 !important;
+  white-space:nowrap !important; letter-spacing:-0.01em;
+  font-size: clamp(1.05rem, 2.2vw, 1.32rem) !important;
+}
+.hero__stats .glass-card--a .glass-card__value{ color:#b1894a !important; }
+.hero__stats .glass-card__value--sm{ font-size:.95rem !important; }
+.hero__stats .glass-card__label{ color:#5a6f8f !important; letter-spacing:.13em !important; }
+
+/* ============================================================
+   DEVELOPER CARDS — premium surface, clear "open" affordance
+   ============================================================ */
+.dev-card{
+  background: var(--card-grad) !important;
+  border:1px solid rgba(22,51,95,.10) !important;
+  box-shadow: 0 10px 30px -20px rgba(22,51,95,.35) !important;
+  transition: transform .45s var(--ease), box-shadow .45s var(--ease), border-color .45s var(--ease) !important;
+}
+.dev-card::before{
+  content:''; position:absolute; top:0; left:0; right:0; height:3px;
+  background:linear-gradient(90deg,var(--gold),var(--gold-soft)); transform:scaleX(0);
+  transform-origin:left; transition:transform .5s var(--ease);
+}
+.dev-card:hover{
+  transform:translateY(-7px) !important;
+  box-shadow: 0 40px 80px -40px rgba(22,51,95,.5), var(--ring) !important;
+  border-color:transparent !important;
+}
+.dev-card:hover::before{ transform:scaleX(1); }
+.dev-card.is-open{ box-shadow:0 44px 90px -46px rgba(22,51,95,.55), var(--ring) !important; }
+.dev-card__name{ color: var(--ink) !important; }
+.dev-card__pos{
+  color:#9a7a3e !important; background:rgba(201,169,110,.12);
+  padding:.32rem .7rem; border-radius:40px; white-space:nowrap;
+}
+/* Toggle becomes a real button */
+.dev-card__toggle{
+  display:inline-flex !important; align-items:center; gap:.5rem;
+  border:1px solid rgba(22,51,95,.18); border-radius:40px;
+  padding:.6rem 1.15rem !important; color:#2a456f !important;
+  transition: background .4s var(--ease), color .4s var(--ease), border-color .4s var(--ease);
+}
+.dev-card:hover .dev-card__toggle{ border-color:var(--gold); }
+.dev-card.is-open .dev-card__toggle,
+.dev-card__toggle:hover{ background:var(--dark); color:#fff !important; border-color:var(--dark); }
+.dev-card.is-open .dev-card__toggle::after{ color:var(--gold) !important; }
+.dev-card__wa{
+  display:inline-flex; margin-top:.4rem; font-weight:600;
+  color:#1f3f78 !important; border-bottom:1px solid rgba(201,169,110,.5); padding-bottom:1px;
+}
+.dev-card__wa:hover{ color:#b1894a !important; }
+
+/* ============================================================
+   READY LISTINGS — lighter, clearer call-to-action
+   ============================================================ */
+.listing-card{ background: var(--card-grad) !important; }
+.listing-card__title{ color: var(--ink) !important; }
+.listing-card__cta{ gap:.6rem; }
+.listing-card__cta .btn{
+  flex:1 1 0; font-size:.68rem !important; letter-spacing:.14em;
+  padding:.8rem .6rem !important; border-radius:8px;
+}
+/* Primary = Property Finder (gold), secondary = WhatsApp (clean outline, not heavy navy) */
+.listing-card__cta .btn--dark{
+  background:transparent !important; color:#1f3f78 !important;
+  border:1px solid rgba(22,51,95,.3) !important;
+}
+.listing-card__cta .btn--dark:hover{
+  background:var(--dark) !important; color:#fff !important; border-color:var(--dark) !important;
+}
+.listing-card__tag{ background:linear-gradient(90deg,#FBF1DA,#EAF1FC) !important; color:#9a7a3e !important; }
+
+/* ============================================================
+   BUTTONS & NAV — subtle sharpening
+   ============================================================ */
+.btn{ border-radius:8px; }
+.btn--gold{ box-shadow:0 12px 30px -12px rgba(201,169,110,.55); }
+.hero__cta .btn--gold{ animation:none !important; }   /* stop the pulsing CTA — calmer, more premium */
+.nav.is-scrolled{ background:rgba(255,255,255,.9) !important; box-shadow:0 1px 0 rgba(22,51,95,.08),0 10px 30px -24px rgba(22,51,95,.4) !important; }
+
+/* Service cards — cleaner surface + crisp index medallion */
+.service-card{ background: var(--card-grad) !important; border-color:rgba(22,51,95,.1) !important; }
+.service-card h3{ color:var(--ink) !important; }
+.service-card:hover{ box-shadow:0 34px 70px -40px rgba(22,51,95,.5), var(--ring) !important; }
+
+/* About + consult headings share the cleaner ink */
+.about__lead, .consult__lead{ color:#3a4e6b; }
+
+/* ============================================================
+   Reduced motion
+   ============================================================ */
+@media (prefers-reduced-motion: reduce){
+  .dev-card::before{ transition:none; }
+}
