@@ -219,3 +219,24 @@
 /* FAQ intro CTA spacing */
 .faq__intro .btn{ margin-top:1.6rem; }
 .faq.section{ background:linear-gradient(180deg,#ffffff,#f7f4ee); }
+
+/* ============================================================
+   v82 — Market Intelligence (real ADREC/DARI data)
+   ============================================================ */
+.market.section{ background:
+  radial-gradient(70% 90% at 85% 0%, rgba(201,169,110,.12), transparent 60%),
+  linear-gradient(180deg,#16335f,#102847); color:#eaf0f8; }
+.market .eyebrow{ color:var(--gold-soft) !important; }
+.market .section__title{ color:#fff !important; }
+.market .section__sub{ color:rgba(234,240,248,.82) !important; }
+.market__grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem; margin-top:1rem; }
+.market__stat{ display:flex; flex-direction:column; gap:.4rem; padding:1.8rem 1.4rem;
+  background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.12);
+  border-top:2px solid var(--gold); border-radius:14px; text-align:center; align-items:center; }
+.market__val{ font-family:var(--serif); font-weight:700; font-size:clamp(1.6rem,3vw,2.3rem); color:var(--gold-soft); line-height:1; }
+.market__lbl{ font-size:.72rem; letter-spacing:.1em; text-transform:uppercase; color:rgba(234,240,248,.8); }
+.market__chg{ font-size:.68rem; letter-spacing:.06em; color:#7fd1a6; font-weight:600; }
+.market__src{ margin-top:1.6rem; text-align:center; font-size:.76rem; color:rgba(234,240,248,.6); line-height:1.5; }
+.market__cta{ text-align:center; margin-top:2rem; }
+@media (max-width:860px){ .market__grid{ grid-template-columns:1fr 1fr; } }
+@media (max-width:460px){ .market__grid{ grid-template-columns:1fr 1fr; gap:.8rem; } .market__stat{ padding:1.3rem .8rem; } }
