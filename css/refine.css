@@ -182,3 +182,40 @@
 @media (prefers-reduced-motion: reduce){
   .dev-card::before{ transition:none; }
 }
+
+/* ============================================================
+   v81 — Lead-magnet brochure + FAQ intro
+   ============================================================ */
+.brochure.section{ background:linear-gradient(180deg,#fbf8f3,#f4eee4); }
+.brochure__grid{ display:grid; grid-template-columns:0.8fr 1.1fr; gap:clamp(2rem,6vw,4.5rem); align-items:center; }
+.brochure__visual{ position:relative; justify-self:center; max-width:360px; width:100%; }
+.brochure__visual img{
+  width:100%; border-radius:12px;
+  box-shadow:0 40px 80px -36px rgba(22,51,95,.55), 0 0 0 1px rgba(22,51,95,.06);
+  transition:transform .5s var(--ease), box-shadow .5s var(--ease);
+}
+.brochure__visual:hover img{ transform:translateY(-6px) rotate(-.6deg); box-shadow:0 56px 100px -40px rgba(22,51,95,.6); }
+.brochure__badge{
+  position:absolute; top:12px; left:12px; background:var(--dark); color:#fff;
+  font-size:.62rem; font-weight:600; letter-spacing:.14em; text-transform:uppercase;
+  padding:.4rem .8rem; border-radius:40px;
+}
+.brochure__lead{ color:#3a4e6b; font-size:1.1rem; line-height:1.6; margin-top:1rem; }
+.brochure__list{ display:grid; gap:.55rem; margin:1.4rem 0 1.8rem; }
+.brochure__list li{ position:relative; padding-left:1.6rem; color:#43536f; font-size:.98rem; }
+.brochure__list li::before{ content:'✓'; position:absolute; left:0; color:var(--gold-deep); font-weight:700; }
+.brochure__form{ display:grid; grid-template-columns:1fr 1fr auto; gap:.8rem; align-items:end; }
+.brochure__form .btn{ height:100%; white-space:nowrap; }
+.brochure__note{ grid-column:1 / -1; font-size:.76rem; color:var(--soft); margin-top:-.1rem; }
+.brochure__thanks{ font-size:1.05rem; color:var(--ink); line-height:1.6; }
+.brochure__thanks a{ color:var(--gold-deep); border-bottom:1px solid rgba(201,169,110,.5); }
+@media (max-width:768px){
+  .brochure__grid{ grid-template-columns:1fr; text-align:center; }
+  .brochure__visual{ max-width:260px; }
+  .brochure__list{ text-align:left; max-width:420px; margin-inline:auto; }
+  .brochure__form{ grid-template-columns:1fr; text-align:left; }
+}
+
+/* FAQ intro CTA spacing */
+.faq__intro .btn{ margin-top:1.6rem; }
+.faq.section{ background:linear-gradient(180deg,#ffffff,#f7f4ee); }

@@ -1,0 +1,45 @@
+/* ============================================================
+   invest.html — high-intent landing page styles
+   Builds on styles.css + refine.css (navy & gold brand).
+   ============================================================ */
+.lp{ background:#fff; }
+.lp-nav{ position:fixed; background:rgba(255,255,255,.9) !important; backdrop-filter:blur(16px) saturate(140%); box-shadow:0 1px 0 rgba(22,51,95,.08); }
+.lp-nav__cta{ padding:.7rem 1.4rem; font-size:.72rem; }
+@media (max-width:560px){ .lp-nav__cta{ display:none; } }
+
+/* Hero */
+.lp-hero{ position:relative; padding:9.5rem 0 4.5rem; overflow:hidden;
+  background:linear-gradient(180deg,#f6eee3 0%,#fbf6ef 16%,#ffffff 52%,#f7f3ec 100%); }
+.lp-hero__bg{ position:absolute; inset:0; z-index:0; opacity:.9;
+  background:
+    linear-gradient(90deg, rgba(255,255,255,.96) 0%, rgba(255,255,255,.7) 42%, rgba(255,255,255,.2) 100%),
+    linear-gradient(180deg, rgba(255,255,255,.2), rgba(250,247,243,.96) 92%),
+    url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=90&w=2600&auto=format&fit=crop');
+  background-size:cover; background-position:center 32%; filter:saturate(1.05) contrast(1.06); }
+.lp-hero__inner{ position:relative; z-index:1; max-width:1000px; }
+.lp-hero__title{ font-size:clamp(2.4rem,6vw,4.6rem); color:var(--ink); line-height:1.02; letter-spacing:-0.02em; margin:.4rem 0 1.2rem; }
+.lp-hero__sub{ font-size:clamp(1.05rem,2.2vw,1.35rem); line-height:1.6; color:#3a4e6b; max-width:62ch; }
+.lp-hero__sub em{ font-style:italic; color:var(--gold-deep); }
+.lp-hero__cta{ display:flex; flex-wrap:wrap; gap:1rem; margin:2.2rem 0 2.6rem; }
+.lp-proof{ display:grid; grid-template-columns:repeat(4,auto); gap:2.4rem; align-items:end; }
+.lp-proof li{ display:flex; flex-direction:column; }
+.lp-proof b{ font-family:var(--serif); font-weight:700; font-size:clamp(1.4rem,2.6vw,2rem); color:var(--ink); line-height:1; }
+.lp-proof span{ font-size:.7rem; letter-spacing:.14em; text-transform:uppercase; color:var(--soft); margin-top:.5rem; }
+@media (max-width:640px){ .lp-proof{ grid-template-columns:1fr 1fr; gap:1.4rem; } }
+
+/* Value */
+.lp-value .services__grid{ grid-template-columns:repeat(4,1fr); }
+@media (max-width:1024px){ .lp-value .services__grid{ grid-template-columns:1fr 1fr; } }
+@media (max-width:640px){ .lp-value .services__grid{ grid-template-columns:1fr; } }
+
+/* Lead form band (navy) */
+.lp-start{ background:
+  radial-gradient(70% 90% at 85% 0%, rgba(201,169,110,.14), transparent 60%),
+  linear-gradient(180deg,#1b3b6b,#13294d); color:#eaf0f8; }
+.lp-start__grid{ display:grid; grid-template-columns:1fr 1fr; gap:clamp(2rem,6vw,4.5rem); align-items:start; }
+.lp-start__lead{ color:rgba(234,240,248,.85); margin-top:1.1rem; font-size:1.05rem; line-height:1.6; }
+.lp-start__channels{ display:flex; flex-direction:column; gap:.5rem; margin-top:1.8rem; }
+.lp-start__channels a{ color:var(--gold-soft); font-weight:500; letter-spacing:.02em; }
+.lp-start__channels a:hover{ color:#fff; }
+.lp-start .consult__form{ background:rgba(255,255,255,.98); }
+@media (max-width:860px){ .lp-start__grid{ grid-template-columns:1fr; } }

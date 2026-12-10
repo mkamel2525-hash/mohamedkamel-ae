@@ -38,6 +38,7 @@
 
   <link rel="preload" as="image" href="assets/mohamed-kamel.png" />
   <link rel="stylesheet" href="css/styles.css?v=79" />
+  <link rel="stylesheet" href="css/refine.css?v=2" />
 
   <!-- Visitor tracking (Google Analytics 4) — replace G-XXXXXXXXXX with your Measurement ID -->
   <script>
@@ -103,6 +104,41 @@
         "name": "Mohamed Kamel | Dubai Luxury Property Advisor",
         "inLanguage": ["en", "ar", "ru"],
         "publisher": { "@id": "https://mohamedkamel.ae/#agent" }
+      }
+    ]
+  }
+  </script>
+
+  <!-- FAQ structured data (Google rich results) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Can a foreigner buy property in Dubai?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Foreign nationals can buy, own and sell freehold property in designated areas across Dubai with full ownership rights — no residency required to purchase. Mohamed Kamel advises international investors on the full process end to end." }
+      },
+      {
+        "@type": "Question",
+        "name": "How does a property Golden Visa work in the UAE?",
+        "acceptedAnswer": { "@type": "Answer", "text": "A property investment of AED 2 million or more qualifies the owner for a 10-year renewable UAE Golden Visa, which can include spouse and dependents. It applies to off-plan and ready property, including mortgaged properties meeting the threshold." }
+      },
+      {
+        "@type": "Question",
+        "name": "What payment plans are available for off-plan property in Dubai?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Off-plan launches typically offer staged plans such as 60/40, 70/30 or 80/20, and some include post-handover payment over 2–3 years. The booking deposit is usually 5–20%. Mohamed shares the current plan for each launch on request." }
+      },
+      {
+        "@type": "Question",
+        "name": "What are the costs of buying property in Dubai?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Budget around the 4% Dubai Land Department (DLD) transfer fee plus registration and admin fees. Agency and mortgage costs may apply. Service charges are ongoing and vary by community." }
+      },
+      {
+        "@type": "Question",
+        "name": "Why work with a private property advisor instead of buying direct?",
+        "acceptedAnswer": { "@type": "Answer", "text": "An independent advisor compares launches across many developers, structures the purchase around your objective (growth, yield, visa or lifestyle), secures priority access and negotiates — at no extra cost to you, since the developer pays the commission." }
       }
     ]
   }
@@ -443,6 +479,44 @@
     </div>
   </section>
 
+  <!-- ============ LEAD MAGNET — INVESTOR BROCHURE ============ -->
+  <section class="brochure section" id="brochure">
+    <div class="container brochure__grid">
+      <div class="brochure__visual reveal">
+        <a href="assets/brochure/uae-investor-collection.pdf" target="_blank" rel="noopener" aria-label="Preview the investor brochure">
+          <img src="assets/brochure/cover.jpg" alt="UAE Selective Property Collection — investor brochure cover" loading="lazy" />
+        </a>
+        <span class="brochure__badge">PDF · 9 pages</span>
+      </div>
+      <div class="brochure__content">
+        <p class="eyebrow reveal" data-i18n="brochure.eyebrow">Free Investor Guide</p>
+        <h2 class="section__title reveal" data-i18n="brochure.title">The UAE Selective Property Collection</h2>
+        <p class="brochure__lead reveal" data-i18n="brochure.lead">
+          Eight hand-picked addresses across Dubai, Abu Dhabi &amp; Ras Al Khaimah — starting prices,
+          payment plans and the investment case for each. The same brief Mohamed shares with private clients.
+        </p>
+        <ul class="brochure__list reveal">
+          <li data-i18n="brochure.b1">Off-plan &amp; branded residences from AED 525K to AED 35M+</li>
+          <li data-i18n="brochure.b2">Full payment plans &amp; capital-profile breakdowns</li>
+          <li data-i18n="brochure.b3">Golden-Visa-eligible options highlighted</li>
+        </ul>
+        <form class="brochure__form reveal" id="brochureForm" novalidate>
+          <input type="text" name="company_website" id="b-hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;" />
+          <div class="field">
+            <input type="text" id="b-name" name="name" required placeholder=" " />
+            <label for="b-name" data-i18n="f.name">Full Name</label>
+          </div>
+          <div class="field">
+            <input type="tel" id="b-whatsapp" name="whatsapp" required placeholder=" " />
+            <label for="b-whatsapp" data-i18n="f.whatsapp">WhatsApp</label>
+          </div>
+          <button type="submit" class="btn btn--gold magnetic" data-i18n="brochure.cta">Send Me the Brochure</button>
+          <p class="brochure__note" data-i18n="brochure.note">Instant download. No spam — your details stay private with Mohamed.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ HOLIDAY HOME INCOME CALCULATOR ============ -->
   <section class="calc section section--beige" id="calculator">
     <div class="container">
@@ -583,6 +657,40 @@
           </div>
           <p class="calc__note" data-i18n="mort.note">Indicative only — actual rates, eligibility and fees vary by bank and profile. UAE expats typically need a 20% down payment for properties under AED 5M. Not financial advice.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="faq section" id="faq">
+    <div class="container faq__grid">
+      <div class="faq__intro">
+        <p class="eyebrow reveal" data-i18n="faq.eyebrow">Answers</p>
+        <h2 class="section__title reveal" data-i18n="faq.title">Investing in Dubai — the questions buyers ask</h2>
+        <p class="section__sub reveal" data-i18n="faq.sub">Straight answers on ownership, visas, payment plans and costs. Have another question? Message Mohamed on WhatsApp.</p>
+        <a href="https://wa.me/971588801766" target="_blank" rel="noopener" class="btn btn--dark magnetic reveal" data-i18n="faq.cta">Ask Mohamed Directly</a>
+      </div>
+      <div class="faq__list">
+        <details class="faq__item reveal">
+          <summary data-i18n="faq.q1">Can a foreigner buy property in Dubai?</summary>
+          <p data-i18n="faq.a1">Yes. Foreign nationals can buy, own and sell freehold property in designated areas across Dubai with full ownership rights — and no residency is required to purchase. Mohamed guides international investors through the entire process.</p>
+        </details>
+        <details class="faq__item reveal">
+          <summary data-i18n="faq.q2">How does the property Golden Visa work?</summary>
+          <p data-i18n="faq.a2">A property investment of AED 2 million or more qualifies you for a 10-year renewable UAE Golden Visa, which can include your spouse and dependents. It applies to both off-plan and ready property, including eligible mortgaged purchases.</p>
+        </details>
+        <details class="faq__item reveal">
+          <summary data-i18n="faq.q3">What payment plans are available for off-plan?</summary>
+          <p data-i18n="faq.a3">Launches typically offer staged plans such as 60/40, 70/30 or 80/20, and some include post-handover payment over 2–3 years. Booking deposits are usually 5–20%. Mohamed shares the current plan for each project on request.</p>
+        </details>
+        <details class="faq__item reveal">
+          <summary data-i18n="faq.q4">What are the costs of buying in Dubai?</summary>
+          <p data-i18n="faq.a4">Budget around the 4% Dubai Land Department (DLD) transfer fee plus registration and admin fees; agency and mortgage costs may apply. Service charges are ongoing and vary by community.</p>
+        </details>
+        <details class="faq__item reveal">
+          <summary data-i18n="faq.q5">Why use a private advisor instead of buying direct?</summary>
+          <p data-i18n="faq.a5">An independent advisor compares launches across many developers, structures the purchase around your objective — growth, yield, visa or lifestyle — secures priority access and negotiates on your behalf. And it costs you nothing extra: the developer pays the commission.</p>
+        </details>
       </div>
     </div>
   </section>
@@ -734,6 +842,35 @@
     <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
   </button>
 
+  <script>
+    /* Brochure lead-magnet: capture the lead, email it to Mohamed, then deliver the PDF. */
+    (function(){
+      var form = document.getElementById('brochureForm');
+      if(!form) return;
+      var PDF = 'assets/brochure/uae-investor-collection.pdf';
+      var ENDPOINT = 'https://formsubmit.co/Mohamed@Deluxehomes.ae';
+      form.addEventListener('submit', function(e){
+        e.preventDefault();
+        if((document.getElementById('b-hp')||{}).value) return;            // bot
+        var name = document.getElementById('b-name').value.trim();
+        var wa = document.getElementById('b-whatsapp').value.trim();
+        if(!name || !wa){ (name?document.getElementById('b-whatsapp'):document.getElementById('b-name')).focus(); return; }
+        try{
+          var fd = new FormData();
+          fd.append('Name', name);
+          fd.append('WhatsApp', wa);
+          fd.append('Lead Source', 'Brochure download — UAE Selective Property Collection');
+          fd.append('_subject', 'Brochure download — ' + name);
+          fd.append('_template', 'table');
+          fd.append('_captcha', 'false');
+          fetch(ENDPOINT, { method:'POST', body:fd, mode:'no-cors', keepalive:true }).catch(function(){});
+        }catch(err){}
+        try{ window.open(PDF, '_blank', 'noopener'); }catch(err){}
+        form.innerHTML = '<p class="brochure__thanks">Thank you, ' + (name.split(' ')[0]||'') +
+          '. Your brochure is opening in a new tab — if it did not, <a href="'+PDF+'" target="_blank" rel="noopener">tap here to download</a>. Mohamed will follow up personally on WhatsApp.</p>';
+      });
+    })();
+  </script>
   <script src="js/i18n.js?v=10"></script>
   <script src="js/dev-i18n.js?v=7"></script>
   <script src="js/main.js?v=78"></script>
