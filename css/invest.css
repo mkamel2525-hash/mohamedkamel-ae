@@ -43,3 +43,7 @@
 .lp-start__channels a:hover{ color:#fff; }
 .lp-start .consult__form{ background:rgba(255,255,255,.98); }
 @media (max-width:860px){ .lp-start__grid{ grid-template-columns:1fr; } }
+
+/* Fix: keep headings legible on the navy lead-form band */
+.lp-start .section__title, .lp-start .section__title--light{ color:#fff !important; }
+.lp-start .section__title::after{ background:linear-gradient(90deg,var(--gold),transparent) !important; }
