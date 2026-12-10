@@ -1,0 +1,21 @@
+Date,Name,WhatsApp,Email,Source,Budget (AED),Location,Objective,Stage,Next Action,Next Action Date,Notes
+2026-12-10,(example) Ahmed R.,+9715xxxxxxx,ahmed@example.com,Website form,3M-7M,Dubai,Capital Growth,New,Send brochure + 3 off-plan options,2026-12-10,Replied in 4 min — wants Emaar/Sobha
+2026-12-10,(example) Olga P.,+9715xxxxxxx,olga@example.com,Instagram DM,1M-3M,Dubai,Rental Yield,Contacted,Share ROI calc + 2 JVC options,2026-12-11,Russian-speaking — send RU brochure
+2026-12-10,(example) James T.,+9715xxxxxxx,james@example.com,Property Finder,7M-15M,Dubai & Abu Dhabi,Golden Visa,Consult booked,Zoom Thu 5pm,2026-12-12,HNW relocating from UK
+,,,,,,,,,,,
+# ----------------------------------------------------------------------
+# HOW TO USE
+# Log EVERY enquiry here the moment it arrives. One row per lead.
+#
+# Source options:      Website form | WhatsApp | Property Finder | Bayut | Instagram | LinkedIn | Referral | Google | Meta Ad | Google Ad | Brochure download
+# Stage pipeline:       New -> Contacted -> Qualified -> Consult booked -> Viewing -> Offer -> Reserved -> Won  (or Lost / Nurture)
+# Objective options:    Capital Growth | Secondary/Ready | Rental Yield | Golden Visa | Holiday Home | Portfolio | Wealth Preservation
+#
+# RULES THAT WIN DEALS
+# 1. First reply in under 5 minutes. Always fill "Next Action" + a date — never leave a lead without one.
+# 2. Review this sheet every morning: anything whose Next Action Date is today or overdue gets actioned first.
+# 3. Lost a lead? Mark Stage = Nurture and add them to the quarterly market-update message.
+# 4. Monthly: count leads by Source to see which channel is actually working, and do more of it.
+#
+# Tip: open this in Google Sheets (File > Import) for filtering/sorting, or ask Claude to spin up a
+# shared Google Sheet version of this tracker.
