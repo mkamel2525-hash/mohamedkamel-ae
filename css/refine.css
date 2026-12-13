@@ -240,3 +240,26 @@
 .market__cta{ text-align:center; margin-top:2rem; }
 @media (max-width:860px){ .market__grid{ grid-template-columns:1fr 1fr; } }
 @media (max-width:460px){ .market__grid{ grid-template-columns:1fr 1fr; gap:.8rem; } .market__stat{ padding:1.3rem .8rem; } }
+
+/* ============================================================
+   v83 — Mobile hero review fixes (stat cards + CTA + FAB)
+   ============================================================ */
+/* 1) All three stat values identical: same deep navy, same size, uniform */
+.hero__stats{ max-width:480px; gap:.7rem; }
+.hero__stats .glass-card__value,
+.hero__stats .glass-card--a .glass-card__value{
+  color:#16335f !important; font-weight:700 !important; font-size:1.2rem !important;
+}
+/* 2) "Dubai & Abu Dhabi" must wrap, never overflow the card edge */
+.hero__stats .glass-card__value--sm{
+  white-space:normal !important; font-size:.9rem !important; line-height:1.18 !important;
+}
+.hero__stats .glass-card__label{ font-size:.62rem !important; }
+/* 3) Phones: one clean column so all three cards are exactly equal width */
+@media (max-width:560px){
+  .hero__stats{ grid-template-columns:1fr !important; max-width:300px; margin-inline:auto; }
+  .hero__stats .glass-card--c{ grid-column:auto !important; }
+  /* WhatsApp button to the bottom corner so it stops covering the stat cards */
+  .fab{ width:52px !important; height:52px !important; bottom:1.1rem !important; }
+  .to-top{ bottom:4.8rem !important; }
+}
