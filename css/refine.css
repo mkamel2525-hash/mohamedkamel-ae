@@ -263,3 +263,9 @@
   .fab{ width:52px !important; height:52px !important; bottom:1.1rem !important; }
   .to-top{ bottom:4.8rem !important; }
 }
+
+/* v83.1 — force single-column stat cards on phones (beat earlier 2-col rule) */
+@media (max-width:560px){
+  .hero .hero__portrait .hero__stats{ grid-template-columns:1fr !important; max-width:300px !important; }
+  .hero .hero__portrait .hero__stats .glass-card--c{ grid-column:auto !important; }
+}
