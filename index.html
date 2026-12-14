@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohamed Kamel · Digital products for e-commerce sellers</title>
+  <meta name="description" content="Guides, templates and calculators for launching and growing an online store in the UAE. Instant download after payment.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#products" data-i18n="skip">Skip to products</a>
+
+  <header class="top">
+    <a class="brand" href="./" aria-label="Mohamed Kamel, home">
+      <span class="brand-mark" aria-hidden="true">MK</span>
+      <span class="brand-name" data-i18n="brand">Mohamed Kamel</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#products" data-i18n="navProducts">Products</a>
+      <a href="#how" data-i18n="navHow">How it works</a>
+      <a href="#faq" data-i18n="navFaq">Questions</a>
+      <button class="lang" type="button" id="langToggle" lang="ar">العربية</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <h1 data-i18n="heroTitle">Everything you need to open an online store in the UAE.</h1>
+        <p class="lede" data-i18n="heroLede">Guides, templates and calculators I use with my own stores. Pay once, download right away, keep the updates.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products" data-i18n="heroCta">See the products</a>
+          <span class="hero-note" data-i18n="heroNote">Prices in AED. Secure checkout by Stripe.</span>
+        </div>
+      </div>
+
+      <div class="printer" aria-hidden="true">
+        <div class="printer-slot"></div>
+        <div class="receipt" id="receipt">
+          <p class="r-center r-strong">MOHAMED KAMEL</p>
+          <p class="r-center">mohamedkamel.ae</p>
+          <p class="r-rule"></p>
+          <ul class="r-lines" id="receiptLines"></ul>
+          <p class="r-rule"></p>
+          <p class="r-row r-strong"><span data-i18n="rTotal">BUNDLE</span><span id="receiptTotal"></span></p>
+          <p class="r-row"><span data-i18n="rDelivery">DELIVERY</span><span data-i18n="rInstant">INSTANT</span></p>
+          <p class="r-rule"></p>
+          <p class="r-center" data-i18n="rThanks">THANK YOU FOR YOUR ORDER</p>
+          <div class="r-barcode"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="products" id="products" aria-labelledby="products-title">
+      <div class="section-head">
+        <h2 id="products-title" data-i18n="productsTitle">Products</h2>
+        <p data-i18n="productsLede">Each one is a digital download. You get the link by email as soon as payment goes through.</p>
+      </div>
+      <ul class="catalog" id="catalog"></ul>
+      <div class="bundle" id="bundle" hidden></div>
+    </section>
+
+    <section class="how" id="how" aria-labelledby="how-title">
+      <h2 id="how-title" data-i18n="howTitle">How buying works</h2>
+      <ol class="steps">
+        <li>
+          <h3 data-i18n="s1t">Choose a product</h3>
+          <p data-i18n="s1d">Select Buy. Stripe opens a secure checkout page. Pay by card, Apple Pay or Google Pay.</p>
+        </li>
+        <li>
+          <h3 data-i18n="s2t">Check your email</h3>
+          <p data-i18n="s2d">Your receipt and download link arrive within a minute. Check spam if you don't see it.</p>
+        </li>
+        <li>
+          <h3 data-i18n="s3t">Download and use it</h3>
+          <p data-i18n="s3d">Files are yours to keep. When a product is updated, you get the new version free.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title" data-i18n="faqTitle">Questions</h2>
+      <details>
+        <summary data-i18n="q1">Can I get a refund?</summary>
+        <p data-i18n="a1">Because the files download instantly, sales are final. If a file doesn't open or isn't what was described, email me within 14 days and I'll fix it or refund you.</p>
+      </details>
+      <details>
+        <summary data-i18n="q2">Do I need a trade licence to use these?</summary>
+        <p data-i18n="a2">No licence is needed to buy. The Launch Kit explains which licence types let you sell online in the UAE and what each one costs.</p>
+      </details>
+      <details>
+        <summary data-i18n="q3">Are the products in Arabic?</summary>
+        <p data-i18n="a3">The listing templates are in both Arabic and English. The other products are in English, with Arabic versions on the way.</p>
+      </details>
+      <details>
+        <summary data-i18n="q4">I didn't get my download email.</summary>
+        <p data-i18n="a4">Check your spam folder first. If it's not there, email me with the address you paid with and I'll resend the link.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>© <span id="year"></span> Mohamed Kamel. <span data-i18n="footRights">All rights reserved.</span></p>
+    <p><span data-i18n="footContact">Contact:</span> <a href="mailto:hello@mohamedkamel.ae">hello@mohamedkamel.ae</a></p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

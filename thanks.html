@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order received · Mohamed Kamel</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=IBM+Plex+Sans+Arabic:wght@400;700&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="thanks">
+    <h1 id="t">Payment received. Thank you.</h1>
+    <p id="d">Your download link is on its way to the email you used at checkout. It usually arrives within a minute; check your spam folder if you don't see it.</p>
+    <a class="btn btn-primary" href="./" id="b">Back to the store</a>
+  </main>
+  <script>
+    var l = null; try { l = localStorage.getItem("lang"); } catch (e) {}
+    if (l === "ar") {
+      document.documentElement.lang = "ar"; document.documentElement.dir = "rtl";
+      document.title = "تم استلام الطلب · محمد كامل";
+      document.getElementById("t").textContent = "تم استلام الدفع. شكرًا لك.";
+      document.getElementById("d").textContent = "رابط التحميل في طريقه إلى البريد الذي استخدمته عند الدفع. يصل عادة خلال دقيقة؛ تحقق من مجلد الرسائل غير المرغوبة إن لم تجده.";
+      document.getElementById("b").textContent = "العودة إلى المتجر";
+    }
+  </script>
+</body>
+</html>
