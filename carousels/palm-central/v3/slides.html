@@ -19,12 +19,17 @@ body{background:#1b1b1b;font-family:Montserrat,sans-serif}
 .mono{display:flex;align-items:center;gap:18px;font-size:19px;letter-spacing:.3em;text-transform:uppercase}
 .mono b{background:rgba(255,255,255,.6);width:58px;height:58px;border:1.5px solid var(--gold);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:30px;letter-spacing:0;color:var(--gold)}
 .pg{font-size:19px;letter-spacing:.3em;color:var(--gold3);font-weight:600}
-.ftr{position:absolute;bottom:58px;left:72px;right:72px;display:flex;justify-content:space-between;align-items:center;font-size:18px;letter-spacing:.22em;text-transform:uppercase;z-index:5;color:var(--mute)}
+.ftr{position:absolute;bottom:104px;left:72px;right:72px;display:flex;justify-content:space-between;align-items:center;font-size:18px;letter-spacing:.22em;text-transform:uppercase;z-index:5;color:var(--mute)}
 .ftr .arr{color:var(--gold);font-weight:600}
 .hair{height:1.5px;background:linear-gradient(90deg,var(--gold),rgba(198,161,91,0))}
 .eyebrow{font-size:21px;letter-spacing:.42em;text-transform:uppercase;color:var(--sea);font-weight:600}
 .bignum{position:absolute;font-family:'Cormorant Garamond',serif;font-weight:700;font-size:420px;line-height:.8;color:transparent;-webkit-text-stroke:1.5px rgba(31,138,146,.22);z-index:1}
-.tag{position:absolute;right:72px;bottom:30px;font-size:14px;letter-spacing:.1em;color:rgba(10,18,34,.45);z-index:6}
+.tag{position:absolute;right:72px;bottom:84px;font-size:14px;letter-spacing:.1em;color:rgba(10,18,34,.45);z-index:6}
+.contact{position:absolute;left:0;right:0;bottom:0;height:76px;z-index:8;background:#fff;border-top:1.5px solid var(--gold);display:flex;align-items:center;justify-content:space-between;padding:0 72px}
+.contact .nm{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:30px;color:var(--ink);letter-spacing:.02em}
+.contact .ti{font-size:15px;letter-spacing:.32em;color:var(--gold3);font-weight:600;margin-left:20px;text-transform:uppercase}
+.contact .ph{font-size:26px;font-weight:600;letter-spacing:.08em;color:var(--ink);display:flex;align-items:center;gap:14px}
+.contact .ph i{font-style:normal;width:40px;height:40px;border-radius:50%;background:var(--gold);color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px}
 </style>
 </head>
 <body>
@@ -33,7 +38,7 @@ body{background:#1b1b1b;font-family:Montserrat,sans-serif}
 <section class="s" id="s1">
   <div class="bg" style="background-image:url(img/beach.png);background-position:68% center;filter:saturate(1.1) brightness(1.04)"></div>
   <div class="shade" style="background:linear-gradient(180deg,rgba(255,255,255,.55) 0%,rgba(255,255,255,0) 18%,rgba(255,255,255,0) 30%,rgba(250,246,238,.92) 47%,#faf6ee 58%)"></div>
-  <div class="hdr"><div class="mono"><b>MK</b><span style="color:var(--ink);background:rgba(255,255,255,.85);padding:12px 18px">Mohamed Kamel</span></div><div class="pg" style="background:rgba(255,255,255,.85);padding:12px 18px">NEW LAUNCH · NAKHEEL</div></div>
+  <div class="hdr"><div></div><div class="pg" style="background:rgba(255,255,255,.85);padding:12px 18px">NEW LAUNCH · NAKHEEL</div></div>
 
 
   <!-- price seal -->
@@ -52,13 +57,14 @@ body{background:#1b1b1b;font-family:Montserrat,sans-serif}
       <span><b style="color:var(--gold)">20%</b> on booking</span><span><b style="color:var(--gold)">216</b> homes</span><span><b style="color:var(--gold)">2030</b> handover</span>
     </div>
   </div>
-  <div class="ftr"><span>@muhamed.kamel</span><span class="arr">SWIPE &nbsp;→</span></div>
+  <div class="ftr"><span></span><span class="arr">SWIPE &nbsp;→</span></div>
   <div class="tag">Illustrative image</div>
+<div class="contact"><div><span class="nm">Mohamed Kamel</span><span class="ti">Sales Manager</span></div><div class="ph"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></i>058 880 1766</div></div>
 </section>
 
 <!-- ============ 2 THE ISLAND (map) ============ -->
 <section class="s" id="s2" style="background:radial-gradient(90% 70% at 50% 45%,#e3f3f4 0%,#faf6ee 72%)">
-  <div class="hdr"><div class="mono"><b>MK</b></div><div class="pg">02 — 09</div></div>
+  <div class="hdr"><div></div><div class="pg">02 — 09</div></div>
   <div class="abs" style="left:72px;right:72px;top:170px;z-index:3">
     <div class="eyebrow">The address</div>
     <div class="serif" style="font-size:88px;font-weight:600;line-height:1;margin-top:22px">The heart of<br><span style="color:var(--gold3);font-style:italic">Palm Jebel Ali</span></div>
@@ -102,13 +108,14 @@ body{background:#1b1b1b;font-family:Montserrat,sans-serif}
   </div>
   <div class="ftr"><span>Between Fronds C &amp; D, on the cove</span><span class="arr">→</span></div>
   <div class="tag">Illustrative map, not to scale</div>
+<div class="contact"><div><span class="nm">Mohamed Kamel</span><span class="ti">Sales Manager</span></div><div class="ph"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></i>058 880 1766</div></div>
 </section>
 
 <!-- ============ 3 HOMES & PRICES ============ -->
 <section class="s sand" id="s3">
   <div class="bg" style="background-image:url(img/beach.png);background-position:70% center;height:470px;bottom:auto"></div>
   <div class="shade" style="height:470px;background:linear-gradient(180deg,rgba(255,255,255,.55) 0%,rgba(255,255,255,0) 40%,rgba(247,242,232,0) 70%,#f7f2e8 100%)"></div>
-  <div class="hdr"><div class="mono"><b style="background:rgba(255,255,255,.7)">MK</b></div><div class="pg" style="color:var(--ink)">03 — 09</div></div>
+  <div class="hdr"><div></div><div class="pg" style="color:var(--ink);background:rgba(255,255,255,.85);padding:12px 18px">03 — 09</div></div>
   <div class="abs" style="left:72px;right:72px;top:420px;z-index:3">
     <div class="eyebrow">Residences &amp; starting prices</div>
     <div class="serif" style="font-size:84px;font-weight:600;line-height:1;margin:18px 0 24px">Choose your home</div>
@@ -121,12 +128,13 @@ body{background:#1b1b1b;font-family:Montserrat,sans-serif}
     </div>
   </div>
   <div class="ftr"><span>Starting prices · subject to availability</span><span class="arr">→</span></div>
+<div class="contact"><div><span class="nm">Mohamed Kamel</span><span class="ti">Sales Manager</span></div><div class="ph"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></i>058 880 1766</div></div>
 </section>
 
 <!-- ============ 4 PAYMENT PLAN ============ -->
 <section class="s" id="s4">
   <div class="bignum" style="right:-30px;top:120px">70</div>
-  <div class="hdr"><div class="mono"><b>MK</b></div><div class="pg">04 — 09</div></div>
+  <div class="hdr"><div></div><div class="pg">04 — 09</div></div>
   <div class="abs" style="left:72px;right:72px;top:190px;z-index:3">
     <div class="eyebrow">Payment plan · 1 &amp; 2 bedroom</div>
     <div class="serif" style="font-size:96px;font-weight:600;line-height:.98;margin-top:22px">Pay <span style="color:var(--gold3);font-style:italic">70%</span><br>during construction</div>
@@ -158,11 +166,12 @@ body{background:#1b1b1b;font-family:Montserrat,sans-serif}
     <b style="color:var(--gold3)">3 bedroom &amp; larger:</b> 20% / 40% / 40%
   </div>
   <div class="ftr"><span>Developer payment plan</span><span class="arr">→</span></div>
+<div class="contact"><div><span class="nm">Mohamed Kamel</span><span class="ti">Sales Manager</span></div><div class="ph"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></i>058 880 1766</div></div>
 </section>
 
 <!-- ============ 5 ENTRY COST ============ -->
 <section class="s sand" id="s5">
-  <div class="hdr"><div class="mono"><b>MK</b></div><div class="pg">05 — 09</div></div>
+  <div class="hdr"><div></div><div class="pg">05 — 09</div></div>
   <div class="abs" style="left:72px;right:72px;top:200px;z-index:3;text-align:center">
     <div class="eyebrow">What you need to start</div>
     <div class="serif" style="font-size:60px;font-weight:500;font-style:italic;margin-top:26px;color:#3a4458">Secure a 1-bedroom on the Palm with</div>
@@ -183,11 +192,12 @@ body{background:#1b1b1b;font-family:Montserrat,sans-serif}
     <div style="background:#fff;border:1.5px solid rgba(198,161,91,.55);padding:30px 34px"><div class="serif" style="font-size:58px;font-weight:600;color:var(--navy)">AED 100K</div><div style="font-size:19px;letter-spacing:.16em;color:#6c7586;margin-top:6px">4% DLD FEE</div></div>
   </div>
   <div class="ftr"><span>On the AED 2.5M entry home</span><span class="arr">→</span></div>
+<div class="contact"><div><span class="nm">Mohamed Kamel</span><span class="ti">Sales Manager</span></div><div class="ph"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></i>058 880 1766</div></div>
 </section>
 
 <!-- ============ 6 LIFESTYLE collage ============ -->
 <section class="s" id="s6">
-  <div class="hdr"><div class="mono"><b>MK</b></div><div class="pg">06 — 09</div></div>
+  <div class="hdr"><div></div><div class="pg">06 — 09</div></div>
   <div class="abs" style="left:72px;top:170px;z-index:3">
     <div class="eyebrow">The lifestyle</div>
     <div class="serif" style="font-size:88px;font-weight:600;line-height:1;margin-top:20px">Resort living,<br><span style="font-style:italic;color:var(--gold3)">every day</span></div>
@@ -207,11 +217,12 @@ body{background:#1b1b1b;font-family:Montserrat,sans-serif}
   </div>
   <div class="ftr"><span>Palm Central · Frond D</span><span class="arr">→</span></div>
   <div class="tag">Illustrative images</div>
+<div class="contact"><div><span class="nm">Mohamed Kamel</span><span class="ti">Sales Manager</span></div><div class="ph"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></i>058 880 1766</div></div>
 </section>
 
 <!-- ============ 7 LOCATION radial ============ -->
 <section class="s" id="s7" style="background:radial-gradient(70% 55% at 50% 57%,#dff1f2 0%,#faf6ee 75%)">
-  <div class="hdr"><div class="mono"><b>MK</b></div><div class="pg">07 — 09</div></div>
+  <div class="hdr"><div></div><div class="pg">07 — 09</div></div>
   <div class="abs" style="left:72px;right:72px;top:170px;z-index:3">
     <div class="eyebrow">Connected</div>
     <div class="serif" style="font-size:88px;font-weight:600;line-height:1;margin-top:20px">Minutes from<br><span style="font-style:italic;color:var(--gold3)">everything</span></div>
@@ -242,12 +253,13 @@ body{background:#1b1b1b;font-family:Montserrat,sans-serif}
   <div class="abs" style="left:770px;top:880px;z-index:3"><div class="serif" style="font-size:58px;color:var(--gold);line-height:1">40<small style="font-size:24px"> min</small></div><div style="font-size:22px;color:#4a5466">Dubai Airport</div></div>
   <div class="ftr"><span>Dedicated 5 km link to Sheikh Zayed Rd</span><span class="arr">→</span></div>
   <div class="tag">Developer drive times</div>
+<div class="contact"><div><span class="nm">Mohamed Kamel</span><span class="ti">Sales Manager</span></div><div class="ph"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></i>058 880 1766</div></div>
 </section>
 
 <!-- ============ 8 WHY ============ -->
 <section class="s sand" id="s8">
   <div class="bignum" style="left:-20px;bottom:40px;-webkit-text-stroke-color:rgba(198,161,91,.28)">04</div>
-  <div class="hdr"><div class="mono"><b>MK</b></div><div class="pg">08 — 09</div></div>
+  <div class="hdr"><div></div><div class="pg">08 — 09</div></div>
   <div class="abs" style="left:72px;right:72px;top:170px;z-index:3">
     <div class="eyebrow">Why Palm Central</div>
     <div class="serif" style="font-size:84px;font-weight:600;line-height:1;margin-top:20px">4 reasons buyers<br><span style="font-style:italic;color:#9b7a3a">are moving fast</span></div>
@@ -258,15 +270,16 @@ body{background:#1b1b1b;font-family:Montserrat,sans-serif}
     <div style="background:#fff;padding:44px 38px;border-top:4px solid var(--gold)"><div class="serif" style="font-size:30px;color:#9b7a3a">03</div><div class="serif" style="font-size:44px;font-weight:600;line-height:1.05;margin:10px 0 12px">Only 216 homes</div><div style="font-size:23px;line-height:1.5;color:#4a5466">A small, private release on the cove.</div></div>
     <div style="background:#fff;padding:44px 38px;border-top:4px solid var(--gold)"><div class="serif" style="font-size:30px;color:#9b7a3a">04</div><div class="serif" style="font-size:44px;font-weight:600;line-height:1.05;margin:10px 0 12px">Golden Visa*</div><div style="font-size:23px;line-height:1.5;color:#4a5466">AED 2M+ property may qualify. Freehold for all.</div></div>
   </div>
-  <div class="abs" style="left:72px;right:72px;bottom:120px;font-size:17px;color:#7b8494;z-index:3;text-align:right">*Subject to UAE eligibility rules at the time of application.</div>
+  <div class="abs" style="left:72px;right:72px;bottom:150px;font-size:17px;color:#7b8494;z-index:3;text-align:right">*Subject to UAE eligibility rules at the time of application.</div>
   <div class="ftr"><span></span><span class="arr">→</span></div>
+<div class="contact"><div><span class="nm">Mohamed Kamel</span><span class="ti">Sales Manager</span></div><div class="ph"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></i>058 880 1766</div></div>
 </section>
 
 <!-- ============ 9 CTA ============ -->
 <section class="s" id="s9">
   <div class="bg" style="background-image:url(img/beach.png);background-position:65% center"></div>
   <div class="shade" style="background:linear-gradient(180deg,rgba(255,255,255,.5) 0%,rgba(255,255,255,0) 18%,rgba(250,246,238,.55) 38%,rgba(250,246,238,.95) 54%,#faf6ee 64%)"></div>
-  <div class="hdr"><div class="mono"><b style="background:rgba(255,255,255,.7)">MK</b></div><div class="pg">09 — 09</div></div>
+  <div class="hdr"><div></div><div class="pg" style="color:var(--ink);background:rgba(255,255,255,.85);padding:12px 18px">09 — 09</div></div>
 
   <div class="abs" style="left:0;right:0;top:470px;z-index:3;text-align:center">
     <div style="width:200px;height:200px;border-radius:50%;margin:0 auto;border:1.5px solid var(--gold);display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(255,255,255,.75)">
@@ -280,9 +293,10 @@ body{background:#1b1b1b;font-family:Montserrat,sans-serif}
   <div class="abs" style="left:72px;right:72px;top:820px;z-index:3;text-align:center">
     <div class="serif" style="font-size:70px;font-weight:600;line-height:1.02">Get the price list<br><span style="font-style:italic;color:var(--gold3)">&amp; floor plans</span></div>
     <div style="margin:40px auto 0;width:620px;background:var(--gold);color:var(--navy);padding:30px 0;font-size:26px;letter-spacing:.24em;font-weight:700">COMMENT “PALM”</div>
-    <div style="font-size:23px;color:#4a5466;margin-top:26px;letter-spacing:.04em">or WhatsApp · <span style="color:var(--gold3)">mohamedkamel.ae</span> &nbsp;·&nbsp; Save for later 🔖</div>
+    <div style="font-size:23px;color:#4a5466;margin-top:26px;letter-spacing:.04em">or WhatsApp · <span style="color:var(--gold3)">058 880 1766</span> &nbsp;·&nbsp; Save for later 🔖</div>
   </div>
-  <div class="abs" style="left:72px;right:72px;bottom:56px;font-size:15px;line-height:1.5;color:#7b8494;z-index:3;text-align:center">Prices and plan per developer’s published materials, Dec 2026. Subject to availability and change. Images illustrative.</div>
+  <div class="abs" style="left:72px;right:72px;bottom:100px;font-size:15px;line-height:1.5;color:#7b8494;z-index:3;text-align:center">Prices and plan per developer’s published materials, Dec 2026. Subject to availability and change. Images illustrative.</div>
+<div class="contact"><div><span class="nm">Mohamed Kamel</span><span class="ti">Sales Manager</span></div><div class="ph"><i><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></i>058 880 1766</div></div>
 </section>
 
 </body>
