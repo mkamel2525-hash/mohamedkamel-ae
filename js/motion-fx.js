@@ -26,8 +26,8 @@ if (!reduce) {
 
   /* 2) Smooth scroll-linked hero depth — a slow parallax + subtle zoom on
      the skyline as you scroll past the hero. Works on mobile too. */
-  const hero = document.querySelector('.hero');
-  const bg = document.querySelector('.hero__bg');
+  const hero = document.querySelector('.hero, .lp-hero');
+  const bg = document.querySelector('.hero__bg, .lp-hero__bg');
   if (hero && bg) {
     scroll(
       animate(bg, { y: [0, 46], scale: [1.04, 1.09] }, { ease: 'linear' }),
