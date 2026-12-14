@@ -67,37 +67,60 @@
   .cta em{font-style:normal;font-family:'Cormorant Garamond',serif;font-size:56px;display:block;margin-top:6px}
   .disc{font-size:19px;line-height:1.5;color:var(--muted);margin-top:26px}
   .light .disc{color:#7b8494}
+
+  /* photo slides */
+  .slide.photo{background-size:cover;background-position:center;color:#fff}
+  .slide.photo::before{content:"";position:absolute;inset:0;
+    background:linear-gradient(180deg,rgba(8,14,28,.55) 0%,rgba(8,14,28,.05) 30%,rgba(8,14,28,.35) 55%,rgba(8,14,28,.94) 82%,rgba(8,14,28,.98) 100%)}
+  .slide.photo > *{position:relative;z-index:1}
+  .slide.photo .body{justify-content:flex-end;padding-bottom:30px}
+  .slide.photo .lead{color:#eef0f4}
+  .slide.photo .frame{z-index:2;border-color:rgba(230,207,154,.7)}
+  .tag{position:absolute;right:62px;bottom:62px;z-index:3;font-size:16px;color:rgba(255,255,255,.55);letter-spacing:.08em}
+  .band{margin:-110px -96px 56px;height:470px;background-size:cover;background-position:center;position:relative}
+  .band::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(246,241,231,1) 100%)}
+  .band.dark::after{background:linear-gradient(180deg,rgba(13,21,38,.2) 40%,rgba(13,21,38,1) 100%)}
+  .band .top{position:absolute;left:96px;right:96px;top:110px;z-index:2}
+  .pill{display:inline-block;background:rgba(201,164,92,.95);color:var(--ink);font-weight:600;font-size:24px;letter-spacing:.18em;text-transform:uppercase;padding:16px 26px;margin-bottom:34px}
+  .glass{background:rgba(13,21,38,.55);backdrop-filter:blur(6px);border:1.5px solid rgba(230,207,154,.5);padding:34px 38px;margin-top:36px}
+
+  .slide .frame{z-index:5}
+  .slide.photo > .frame{position:absolute}
+  .slide.photo > .tag{position:absolute}
+  .slide.photo.heavy::before{background:linear-gradient(180deg,rgba(8,14,28,.55) 0%,rgba(8,14,28,.15) 22%,rgba(8,14,28,.75) 42%,rgba(8,14,28,.95) 60%,rgba(8,14,28,.98) 100%)}
+  .slide.photo .kicker{color:var(--gold2);text-shadow:0 2px 12px rgba(0,0,0,.6)}
 </style>
 </head>
 <body>
 
 <!-- 1 COVER -->
-<section class="slide" id="s1">
+<section class="slide photo" id="s1" style="background-image:url(img/aerial.png)">
   <div class="frame"></div>
-  <div class="top"><div class="mk">MK</div><div>New launch · Nakheel</div></div>
+  <div class="top"><div class="mk" style="background:rgba(13,21,38,.4)">MK</div><div style="color:#fff">New launch · Nakheel</div></div>
   <div class="body">
-    <div class="kicker">Palm Jebel Ali · Dubai</div>
-    <h1>Own a beachfront home on <span class="gold">Palm Jebel Ali</span></h1>
+    <div><span class="pill">From AED 2.5M</span></div>
+    <h1 style="font-size:124px">Beachfront living on <span style="color:var(--gold2)">Palm Jebel Ali</span></h1>
     <div class="rule"></div>
-    <p class="lead">Palm Central Private Residences, Frond D.<br>From <b style="color:var(--gold2)">AED 2.5M</b> with 20% on booking.</p>
+    <p class="lead">Palm Central Private Residences · Frond D<br>20% on booking · Completion Oct 2030</p>
   </div>
-  <div class="foot"><span>@muhamed.kamel</span><span class="swipe">Swipe →</span></div>
+  <div class="foot" style="color:#cfd5e0"><span>@muhamed.kamel</span><span class="swipe">Swipe →</span></div>
+  <div class="tag">Illustrative image</div>
 </section>
 
 <!-- 2 WHAT IT IS -->
 <section class="slide light" id="s2">
   <div class="frame"></div>
-  <div class="top"><div class="mk">MK</div><div class="count">02 / 09</div></div>
-  <div class="body">
+  <div class="band" style="background-image:url(img/beach.png)"><div class="top"><div class="mk" style="background:rgba(255,255,255,.75)">MK</div><div class="count" style="color:#fff">02 / 09</div></div></div>
+  <div class="body" style="justify-content:flex-start">
     <div class="kicker">The project</div>
-    <h2>A small, private release at the heart of the island</h2>
-    <div class="stats">
-      <div class="stat"><b>216</b><span>Homes only</span></div>
-      <div class="stat"><b>3</b><span>Boutique buildings</span></div>
-      <div class="stat"><b>1–5</b><span>Bedrooms</span></div>
-      <div class="stat"><b>Beach</b><span>Private access</span></div>
+    <h2 style="font-size:76px;margin-bottom:34px">A private release at the heart of the island</h2>
+    <div class="stats" style="grid-template-columns:repeat(4,1fr);gap:18px">
+      <div class="stat" style="padding:30px 20px"><b style="font-size:64px">216</b><span style="font-size:18px">Homes only</span></div>
+      <div class="stat" style="padding:30px 20px"><b style="font-size:64px">3</b><span style="font-size:18px">Buildings</span></div>
+      <div class="stat" style="padding:30px 20px"><b style="font-size:64px">1–5</b><span style="font-size:18px">Bedrooms</span></div>
+      <div class="stat" style="padding:30px 20px"><b style="font-size:64px">Beach</b><span style="font-size:18px">Private</span></div>
     </div>
-    <p class="lead" style="margin-top:44px">Between Fronds C &amp; D, facing the cove. Apartments, duplex townhouses and penthouses.</p>
+    <p class="lead" style="margin-top:36px;font-size:30px">Between Fronds C &amp; D, facing the cove. Apartments, duplex townhouses and penthouses.</p>
   </div>
   <div class="foot"><span>Palm Central · Frond D</span><span class="swipe">→</span></div>
 </section>
@@ -152,37 +175,39 @@
 </section>
 
 <!-- 6 LIFESTYLE -->
-<section class="slide light" id="s6">
+<section class="slide photo heavy" id="s6" style="background-image:url(img/pool.png)">
   <div class="frame"></div>
-  <div class="top"><div class="mk">MK</div><div class="count">06 / 09</div></div>
+  <div class="top"><div class="mk" style="background:rgba(13,21,38,.4)">MK</div><div class="count" style="color:#fff">06 / 09</div></div>
   <div class="body">
     <div class="kicker">The lifestyle</div>
     <h2>Resort living, every day</h2>
-    <ul class="list">
-      <li><i>01</i>Private beach, direct access</li>
-      <li><i>02</i>Infinity pool over the cove</li>
-      <li><i>03</i>Padel &amp; beach volleyball</li>
-      <li><i>04</i>Clubhouse, gym &amp; yoga studio</li>
-      <li style="border:0"><i>05</i>Kids’ play areas, indoor &amp; out</li>
-    </ul>
+    <div class="glass">
+      <ul class="list">
+        <li style="font-size:32px;padding:16px 0"><i>01</i>Private beach, direct access</li>
+        <li style="font-size:32px;padding:16px 0"><i>02</i>Infinity pool over the cove</li>
+        <li style="font-size:32px;padding:16px 0"><i>03</i>Padel &amp; beach volleyball</li>
+        <li style="font-size:32px;padding:16px 0"><i>04</i>Clubhouse, gym &amp; yoga studio</li>
+        <li style="font-size:32px;padding:16px 0;border:0"><i>05</i>Kids’ play areas, indoor &amp; out</li>
+      </ul>
+    </div>
   </div>
-  <div class="foot"><span>Palm Central · Frond D</span><span class="swipe">→</span></div>
+  <div class="foot" style="color:#cfd5e0"><span>Palm Central · Frond D</span><span class="swipe">→</span></div>
+  <div class="tag">Illustrative image</div>
 </section>
 
 <!-- 7 LOCATION -->
 <section class="slide" id="s7">
   <div class="frame"></div>
-  <div class="top"><div class="mk">MK</div><div class="count">07 / 09</div></div>
-  <div class="body">
+  <div class="band dark" style="background-image:url(img/aerial.png);background-position:center 30%"><div class="top"><div class="mk" style="background:rgba(13,21,38,.5)">MK</div><div class="count" style="color:#fff">07 / 09</div></div></div>
+  <div class="body" style="justify-content:flex-start;margin-top:-20px">
     <div class="kicker">Location</div>
-    <h2>Centre of Palm Jebel Ali</h2>
-    <div class="drive"><span>Bluewaters Island</span><b>23<small>min</small></b></div>
-    <div class="drive"><span>Al Maktoum Airport (DWC)</span><b>25<small>min</small></b></div>
-    <div class="drive"><span>Palm Jumeirah</span><b>28<small>min</small></b></div>
-    <div class="drive" style="border:0"><span>Dubai Airport (DXB)</span><b>40<small>min</small></b></div>
-    <p class="lead" style="margin-top:30px;font-size:28px">Direct link to Sheikh Zayed Road via a dedicated 5 km highway.</p>
+    <h2 style="font-size:76px;margin-bottom:20px">Centre of Palm Jebel Ali</h2>
+    <div class="drive" style="padding:18px 0"><span>Bluewaters Island</span><b>23<small>min</small></b></div>
+    <div class="drive" style="padding:18px 0"><span>Al Maktoum Airport (DWC)</span><b>25<small>min</small></b></div>
+    <div class="drive" style="padding:18px 0"><span>Palm Jumeirah</span><b>28<small>min</small></b></div>
+    <div class="drive" style="padding:18px 0;border:0"><span>Dubai Airport (DXB)</span><b>40<small>min</small></b></div>
   </div>
-  <div class="foot"><span>Developer drive times</span><span class="swipe">→</span></div>
+  <div class="foot"><span>Via dedicated 5 km link to Sheikh Zayed Rd</span><span class="swipe">→</span></div>
 </section>
 
 <!-- 8 WHY NOW -->
@@ -204,18 +229,18 @@
 </section>
 
 <!-- 9 CTA -->
-<section class="slide" id="s9">
+<section class="slide photo heavy" id="s9" style="background-image:url(img/beach.png)">
   <div class="frame"></div>
-  <div class="top"><div class="mk">MK</div><div class="count">09 / 09</div></div>
+  <div class="top"><div class="mk" style="background:rgba(13,21,38,.4)">MK</div><div class="count" style="color:#fff">09 / 09</div></div>
   <div class="body">
     <div class="kicker">Get the details</div>
     <h2>Want the price list &amp; floor plans?</h2>
-    <p class="lead">I’ll send you live availability and help you choose the right unit and payment plan.</p>
+    <p class="lead">I’ll send live availability and help you choose the right unit and payment plan.</p>
     <div class="cta">Comment <em>“PALM”</em></div>
-    <p class="lead" style="margin-top:40px;font-size:30px">or WhatsApp me · <span style="color:var(--gold2)">mohamedkamel.ae</span><br>Save this post for later 🔖</p>
-    <p class="disc">Prices and plan per developer’s published materials, Dec 2026. Subject to availability and change. Images and layouts indicative.</p>
+    <p class="lead" style="margin-top:30px;font-size:28px">or WhatsApp me · <span style="color:var(--gold2)">mohamedkamel.ae</span> · Save this post 🔖</p>
+    <p class="disc" style="color:#aab3c4">Prices and plan per developer’s published materials, Dec 2026. Subject to availability and change. Images illustrative.</p>
   </div>
-  <div class="foot"><span>Mohamed Kamel · Dubai Luxury Property Advisor</span></div>
+  <div class="foot" style="color:#cfd5e0"><span>Mohamed Kamel · Dubai Luxury Property Advisor</span></div>
 </section>
 
 </body>
