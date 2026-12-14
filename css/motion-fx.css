@@ -1,0 +1,30 @@
+/* ============================================================
+   Motion FX polish — preview layer (21st.dev / 60fps.design ideas)
+   Tasteful card refresh to pair with the Motion micro-interactions.
+   On-brand (navy + gold). Loaded after refine.css in the preview.
+   ============================================================ */
+
+/* Smooth GPU transforms for the spring-hover cards */
+.glass-card, .market__stat, .listing-card, .faq__item, .brochure__visual { will-change: transform; }
+
+/* Refined hover elevation + gold edge glow on the key cards */
+.listing-card, .service-card, .dev-card {
+  transition: box-shadow .45s cubic-bezier(.22,1,.36,1), border-color .45s cubic-bezier(.22,1,.36,1);
+}
+.listing-card:hover, .service-card:hover, .dev-card:hover {
+  box-shadow: 0 38px 84px -42px rgba(22,51,95,.55), 0 0 0 1px rgba(201,169,110,.5) !important;
+  border-color: transparent !important;
+}
+
+/* Listing cards: a soft gold sweep on hover (subtle, premium) */
+.listing-card { position: relative; overflow: hidden; }
+.listing-card::after {
+  content: ''; position: absolute; inset: 0; pointer-events: none; opacity: 0;
+  background: radial-gradient(120% 80% at 50% -10%, rgba(201,169,110,.12), transparent 60%);
+  transition: opacity .5s cubic-bezier(.22,1,.36,1);
+}
+.listing-card:hover::after { opacity: 1; }
+
+/* Market stat cards get the same tactile depth cue */
+.market__stat { transition: box-shadow .45s cubic-bezier(.22,1,.36,1); }
+.market__stat:hover { box-shadow: 0 30px 60px -34px rgba(0,0,0,.5); }
