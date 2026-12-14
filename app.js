@@ -3,12 +3,12 @@
     en: {
       skip: "Skip to products", brand: "Mohamed Kamel",
       navProducts: "Products", navHow: "How it works", navFaq: "Questions",
-      heroTitle: "Everything you need to open an online store in the UAE.",
-      heroLede: "Guides, templates and calculators I use with my own stores. Pay once, download right away, keep the updates.",
+      heroTitle: "Ramadan planners and Arabic Canva templates.",
+      heroLede: "Bilingual planners for a calmer, more organised Ramadan, and ready-made Arabic templates for your business's Instagram. Download right after you pay.",
       heroCta: "See the products", heroNote: "Prices in AED. Secure checkout by Stripe.",
-      rTotal: "BUNDLE", rDelivery: "DELIVERY", rInstant: "INSTANT", rThanks: "THANK YOU FOR YOUR ORDER",
+      rTotal: "RAMADAN BUNDLE", rDelivery: "DELIVERY", rInstant: "INSTANT", rThanks: "RAMADAN KAREEM",
       productsTitle: "Products",
-      productsLede: "Each one is a digital download. You get the link by email as soon as payment goes through.",
+      productsLede: "Every product is a digital download. Nothing is shipped: you get the files by email as soon as you pay.",
       buy: "Buy", buyBundle: "Buy the bundle",
       soon: "Checkout for this product opens soon. Email hello@mohamedkamel.ae to order now.",
       howTitle: "How buying works",
@@ -16,23 +16,23 @@
       s2t: "Check your email", s2d: "Your receipt and download link arrive within a minute. Check spam if you don't see it.",
       s3t: "Download and use it", s3d: "Files are yours to keep. When a product is updated, you get the new version free.",
       faqTitle: "Questions",
-      q1: "Can I get a refund?", a1: "Because the files download instantly, sales are final. If a file doesn't open or isn't what was described, email me within 14 days and I'll fix it or refund you.",
-      q2: "Do I need a trade licence to use these?", a2: "No licence is needed to buy. The Launch Kit explains which licence types let you sell online in the UAE and what each one costs.",
-      q3: "Are the products in Arabic?", a3: "The listing templates are in both Arabic and English. The other products are in English, with Arabic versions on the way.",
+      q1: "Are the planners dated?", a1: "No. The pages are undated, so they work for Ramadan 2027 and every year after. Print as many copies as you need for your own family.",
+      q2: "Do I need Canva Pro for the templates?", a2: "No. Every template uses only free Canva elements and free Arabic fonts, so a free Canva account is enough and you won't see watermarks.",
+      q3: "How do I edit a Canva template?", a3: "Your download is a PDF with a template link. Open it, log in to Canva and you get your own copy. Change the text, colours, photos and logo, then download as PNG or JPG.",
       q4: "I didn't get my download email.", a4: "Check your spam folder first. If it's not there, email me with the address you paid with and I'll resend the link.",
       footRights: "All rights reserved.", footContact: "Contact:",
       currency: "AED", langSwitch: "العربية", langSwitchCode: "ar",
-      title: "Mohamed Kamel · Digital products for e-commerce sellers"
+      title: "Ramadan planners and Arabic Canva templates · Mohamed Kamel"
     },
     ar: {
       skip: "انتقل إلى المنتجات", brand: "محمد كامل",
       navProducts: "المنتجات", navHow: "طريقة الشراء", navFaq: "أسئلة",
-      heroTitle: "كل ما تحتاجه لفتح متجر إلكتروني في الإمارات.",
-      heroLede: "أدلة وقوالب وحاسبات أستخدمها في متاجري الخاصة. ادفع مرة واحدة، حمّل فورًا، واحصل على التحديثات.",
+      heroTitle: "مخططات رمضان وقوالب كانفا بالعربية.",
+      heroLede: "مخططات ثنائية اللغة لرمضان أكثر هدوءًا وتنظيمًا، وقوالب عربية جاهزة لحساب إنستغرام الخاص بعملك. التحميل فور الدفع.",
       heroCta: "تصفح المنتجات", heroNote: "الأسعار بالدرهم. دفع آمن عبر Stripe.",
-      rTotal: "الباقة", rDelivery: "التسليم", rInstant: "فوري", rThanks: "شكرًا لطلبك",
+      rTotal: "باقة رمضان", rDelivery: "التسليم", rInstant: "فوري", rThanks: "رمضان كريم",
       productsTitle: "المنتجات",
-      productsLede: "جميعها ملفات رقمية. يصلك رابط التحميل بالبريد الإلكتروني فور إتمام الدفع.",
+      productsLede: "جميع المنتجات ملفات رقمية ولا يتم شحن أي شيء: تصلك الملفات بالبريد الإلكتروني فور الدفع.",
       buy: "اشترِ الآن", buyBundle: "اشترِ الباقة",
       soon: "الدفع لهذا المنتج سيفتح قريبًا. راسلنا على hello@mohamedkamel.ae للطلب الآن.",
       howTitle: "طريقة الشراء",
@@ -40,18 +40,19 @@
       s2t: "افحص بريدك", s2d: "يصلك الإيصال ورابط التحميل خلال دقيقة. تحقق من مجلد الرسائل غير المرغوبة إن لم تجده.",
       s3t: "حمّل واستخدم", s3d: "الملفات ملكك. عند تحديث أي منتج تحصل على النسخة الجديدة مجانًا.",
       faqTitle: "أسئلة",
-      q1: "هل يمكنني استرداد المبلغ؟", a1: "لأن الملفات تُحمّل فورًا فالبيع نهائي. إذا لم يفتح الملف أو لم يطابق الوصف، راسلني خلال ١٤ يومًا وسأصلحه أو أعيد المبلغ.",
-      q2: "هل أحتاج رخصة تجارية لاستخدامها؟", a2: "لا تحتاج رخصة للشراء. تشرح حقيبة الإطلاق أنواع الرخص التي تسمح بالبيع عبر الإنترنت في الإمارات وتكلفة كل منها.",
-      q3: "هل المنتجات باللغة العربية؟", a3: "قوالب صفحات المنتجات بالعربية والإنجليزية. باقي المنتجات بالإنجليزية والنسخ العربية قيد الإعداد.",
+      q1: "هل المخططات مؤرخة؟", a1: "لا. الصفحات غير مؤرخة، فتصلح لرمضان ٢٠٢٧ وكل عام بعده. اطبع ما تحتاجه من نسخ لعائلتك.",
+      q2: "هل أحتاج كانفا برو للقوالب؟", a2: "لا. كل القوالب تستخدم عناصر كانفا المجانية وخطوطًا عربية مجانية، فيكفي حساب مجاني ولن تظهر علامات مائية.",
+      q3: "كيف أعدّل قالب كانفا؟", a3: "ملف التحميل PDF فيه رابط القالب. افتحه وسجّل الدخول إلى كانفا لتحصل على نسختك الخاصة. غيّر النصوص والألوان والصور والشعار ثم حمّل التصميم PNG أو JPG.",
       q4: "لم يصلني بريد التحميل.", a4: "تحقق أولًا من مجلد الرسائل غير المرغوبة. إن لم تجده، راسلني بالبريد الذي دفعت به وسأعيد إرسال الرابط.",
       footRights: "جميع الحقوق محفوظة.", footContact: "للتواصل:",
       currency: "درهم", langSwitch: "English", langSwitchCode: "en",
-      title: "محمد كامل · منتجات رقمية للتجارة الإلكترونية"
+      title: "مخططات رمضان وقوالب كانفا بالعربية · محمد كامل"
     }
   };
 
   var products = window.PRODUCTS || [];
-  var bundle = window.BUNDLE;
+  var categories = window.CATEGORIES || [];
+  var bundles = window.BUNDLES || [];
   var lang = "en";
   var saved = null;
   try { saved = localStorage.getItem("lang"); } catch (e) {}
@@ -83,50 +84,65 @@
     return a;
   }
 
+  function productRow(p) {
+    var c = p[lang];
+    var li = el("li", "item");
+    var body = el("div", "item-body");
+    body.appendChild(el("h4", "item-name", c.name));
+    body.appendChild(el("p", "item-desc", c.desc));
+    body.appendChild(el("p", "item-format", p.format[lang]));
+    var side = el("div", "item-side");
+    side.appendChild(el("p", "tag", price(p.price, lang)));
+    side.appendChild(buyButton(p.stripeLink, T[lang].buy, c.name));
+    li.appendChild(body);
+    li.appendChild(side);
+    return li;
+  }
+
   function renderCatalog() {
-    var list = document.getElementById("catalog");
-    list.textContent = "";
-    products.forEach(function (p) {
-      var c = p[lang];
-      var li = el("li", "item");
-      var body = el("div", "item-body");
-      body.appendChild(el("h3", "item-name", c.name));
-      body.appendChild(el("p", "item-desc", c.desc));
-      body.appendChild(el("p", "item-format", p.format[lang]));
-      var side = el("div", "item-side");
-      var tag = el("p", "tag", price(p.price, lang));
-      side.appendChild(tag);
-      side.appendChild(buyButton(p.stripeLink, T[lang].buy, c.name));
-      li.appendChild(body);
-      li.appendChild(side);
-      list.appendChild(li);
+    var root = document.getElementById("catalog");
+    root.textContent = "";
+    categories.forEach(function (cat) {
+      var items = products.filter(function (p) { return p.category === cat.id; });
+      if (!items.length) return;
+      var group = el("section", "group");
+      group.id = cat.id;
+      var head = el("div", "group-head");
+      head.appendChild(el("h3", null, cat[lang].name));
+      head.appendChild(el("p", null, cat[lang].note));
+      group.appendChild(head);
+      var ul = el("ul", "catalog");
+      items.forEach(function (p) { ul.appendChild(productRow(p)); });
+      group.appendChild(ul);
+      root.appendChild(group);
     });
 
-    var b = document.getElementById("bundle");
-    if (bundle) {
-      b.hidden = false;
-      b.textContent = "";
+    var b = document.getElementById("bundles");
+    b.textContent = "";
+    bundles.forEach(function (x) {
+      var box = el("div", "bundle");
       var txt = el("div", "bundle-text");
-      txt.appendChild(el("h3", null, bundle[lang].name));
-      txt.appendChild(el("p", null, bundle[lang].note));
+      txt.appendChild(el("h3", null, x[lang].name));
+      txt.appendChild(el("p", null, x[lang].note));
       var side = el("div", "item-side");
-      side.appendChild(el("p", "tag tag-bundle", price(bundle.price, lang)));
-      side.appendChild(buyButton(bundle.stripeLink, T[lang].buyBundle, bundle[lang].name));
-      b.appendChild(txt);
-      b.appendChild(side);
-    }
+      side.appendChild(el("p", "tag", price(x.price, lang)));
+      side.appendChild(buyButton(x.stripeLink, T[lang].buyBundle, x[lang].name));
+      box.appendChild(txt);
+      box.appendChild(side);
+      b.appendChild(box);
+    });
   }
 
   function renderReceipt() {
     var ul = document.getElementById("receiptLines");
     ul.textContent = "";
-    products.forEach(function (p) {
+    products.filter(function (p) { return p.receipt; }).forEach(function (p) {
       var li = el("li", "r-row");
       li.appendChild(el("span", null, p[lang].name));
       li.appendChild(el("span", null, price(p.price, lang)));
       ul.appendChild(li);
     });
-    document.getElementById("receiptTotal").textContent = bundle ? price(bundle.price, lang) : "";
+    document.getElementById("receiptTotal").textContent = bundles.length ? price(bundles[0].price, lang) : "";
   }
 
   function apply(l) {
