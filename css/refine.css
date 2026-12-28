@@ -296,3 +296,9 @@ html.rtl .dev-card__launches .lp, html.rtl .dev-card__launches .lx, html.rtl .de
 html.rtl .dev-card__launches .lx{ unicode-bidi:normal; }
 html.rtl .dev-card__launches .lx li{ padding-left:0 !important; padding-right:14px !important; text-align:right; }
 html.rtl .dev-card__launches .lx li::before{ left:auto !important; right:0 !important; }
+
+/* Brand colours for the newer social buttons */
+.chan--th svg, .chan--tt svg{ color:#000; }
+.chan--fb svg{ color:#1877F2; }
+.chan--th:hover, .chan--tt:hover{ background:#000; border-color:#000; color:#fff; }
+.chan--fb:hover{ background:#1877F2; border-color:#1877F2; color:#fff; }
