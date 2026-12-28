@@ -276,7 +276,7 @@
         const launches = (d.launches || []).slice(0, 5).map(ln => {
           const detail = [
             locPrice(ln.price, l),
-            (ln.plan ? (ln.plan === 'Flexible' ? dt('Flexible') : ln.plan) + ' ' + planWord : ''),
+            (ln.plan ? (l === 'en' ? ln.plan + ' ' + planWord : planWord + ' ' + ln.plan) : ''),
             (ln.ho ? hoWord + ' ' + ln.ho : '')
           ].filter(Boolean).join('  ·  ');
           const breakdown = (ln.details && ln.details.length)

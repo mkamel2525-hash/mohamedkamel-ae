@@ -89,3 +89,9 @@ body.op .nav{ background:rgba(255,255,255,.92); backdrop-filter:blur(12px); }
 /* Footer glow escaped its box and widened the page on phones; RTL left the developer strip empty */
 .footer{ position:relative; overflow:hidden; }
 html.rtl .trust__marquee, html.rtl .trust__track{ direction:ltr; }
+
+/* Arabic project cards read right-to-left; Latin prices and dates keep their own order */
+html.rtl .dev-card__launches .lp, html.rtl .dev-card__launches .lx, html.rtl .dev-card__pricing{ direction:rtl !important; text-align:right !important; unicode-bidi:plaintext; }
+html.rtl .dev-card__launches .lx{ unicode-bidi:normal; }
+html.rtl .dev-card__launches .lx li{ padding-left:0 !important; padding-right:14px !important; text-align:right; }
+html.rtl .dev-card__launches .lx li::before{ left:auto !important; right:0 !important; }

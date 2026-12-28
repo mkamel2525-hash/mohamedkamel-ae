@@ -135,10 +135,8 @@
 .dev-card__toggle:hover{ background:var(--dark); color:#fff !important; border-color:var(--dark); }
 .dev-card.is-open .dev-card__toggle::after{ color:var(--gold) !important; }
 .dev-card__wa{
-  display:inline-flex; margin-top:.4rem; font-weight:600;
-  color:#1f3f78 !important; border-bottom:1px solid rgba(201,169,110,.5); padding-bottom:1px;
+  margin-top:.4rem; font-weight:600;
 }
-.dev-card__wa:hover{ color:#b1894a !important; }
 
 /* ============================================================
    READY LISTINGS — lighter, clearer call-to-action
@@ -292,3 +290,9 @@ html.rtl .brochure__list li::before{ left:auto; right:0; }
 }
 /* The developer strip is positioned left-to-right by script; RTL left it empty in Arabic */
 html.rtl .trust__marquee, html.rtl .trust__track{ direction:ltr; }
+
+/* Arabic project cards read right-to-left; Latin prices and dates keep their own order */
+html.rtl .dev-card__launches .lp, html.rtl .dev-card__launches .lx, html.rtl .dev-card__pricing{ direction:rtl !important; text-align:right !important; unicode-bidi:plaintext; }
+html.rtl .dev-card__launches .lx{ unicode-bidi:normal; }
+html.rtl .dev-card__launches .lx li{ padding-left:0 !important; padding-right:14px !important; text-align:right; }
+html.rtl .dev-card__launches .lx li::before{ left:auto !important; right:0 !important; }
