@@ -1,0 +1,7 @@
+# Used only by GitHub's branch-based Pages build, which can run alongside
+# .github/workflows/deploy-pages.yml. Keeps internal notes off the website.
+exclude:
+  - growth
+  - design-system
+  - preview.html
+  - README.md
