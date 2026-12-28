@@ -34,22 +34,11 @@
     if (ov) ov.insertAdjacentElement('afterend', aura); else hero.insertBefore(aura, hero.firstChild);
   }
 
-  /* 3) Gentle hero parallax on scroll (desktop) */
-  if (fine) {
-    var hbg = document.querySelector('.hero__bg');
-    var sY = 0, pRaf = 0;
-    window.addEventListener('scroll', function () {
-      sY = window.scrollY || 0;
-      if (!pRaf) pRaf = requestAnimationFrame(function () {
-        if (sY < 1000 && hbg) hbg.style.transform = 'translateY(' + (sY * 0.12) + 'px) scale(1.06)';
-        pRaf = 0;
-      });
-    }, { passive: true });
-  }
+  /* 3) Hero parallax lives in motion-fx.js (single owner of .hero__bg transform) */
 
   /* 4) 3D tilt on static cards (desktop) */
   if (fine) {
-    var tiltSel = '.service-card, .listing-card, .calc__card';
+    var tiltSel = '.listing-card, .calc__card' /* service + dev cards tilt in main.js */;
     document.querySelectorAll(tiltSel).forEach(function (c) {
       c.classList.add('tiltable');
       c.addEventListener('pointermove', function (e) {

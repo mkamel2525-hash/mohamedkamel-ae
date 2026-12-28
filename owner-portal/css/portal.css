@@ -85,3 +85,7 @@ body.op .nav{ background:rgba(255,255,255,.92); backdrop-filter:blur(12px); }
 /* brief highlight when a developer card is opened from the blue line */
 .dev-card.is-flash{ box-shadow:0 0 0 3px var(--gold,#DDB972), 0 20px 45px -18px rgba(0,0,0,.35); transition:box-shadow .4s; }
 .trust__logo{ cursor:pointer; }
+
+/* Footer glow escaped its box and widened the page on phones; RTL left the developer strip empty */
+.footer{ position:relative; overflow:hidden; }
+html.rtl .trust__marquee, html.rtl .trust__track{ direction:ltr; }

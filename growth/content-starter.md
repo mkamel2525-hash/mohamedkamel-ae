@@ -13,10 +13,11 @@ comment + DM within the hour. Consistency beats volume.
 Format for each: **HOOK** (first 2 sec, on-screen text) → **BODY** (what you say) → **CTA**.
 Shoot vertical, good light, subtitles on. Keep to 20–40 seconds.
 
-### Reel 1 — "AED 666K in Dubai" (entry-point hook)
-- **HOOK (on screen):** "A brand-new Dubai home for AED 666K?"
-- **BODY:** "This is Raw District 2 on Sheikh Zayed Road — fully furnished studios from AED 666,000, a simple 50/50 plan, handover 2029, metro on your doorstep. 362 units sold in the first two months, so availability moves fast."
-- **CTA:** "Want the floor plans and remaining units? Message me — link in bio."
+### Reel 1 — "AED 724K on a golf community" (entry-point hook)
+- **HOOK (on screen):** "A new Dubai home from AED 724K?"
+- **BODY:** "This is DAMAC Lilac in DAMAC Hills. Studios from AED 724,000 on a 50/50 plan, with handover planned for 2030. It has 288 homes, and some look over the golf course."
+- **CTA:** "Want the floor plans and what's still available? Message me, link in bio."
+- _Replaces the Raw District 2 script: its apartments are sold out, so please don't film that one._
 
 ### Reel 2 — "How Dubai payment plans actually work" (educational)
 - **HOOK:** "You don't need the full price to buy off-plan in Dubai."
@@ -28,15 +29,16 @@ Shoot vertical, good light, subtitles on. Keep to 20–40 seconds.
 - **BODY:** "AED 2 million in property — off-plan or ready — qualifies you for a 10-year renewable Golden Visa, and it covers your spouse and kids. It even works on eligible mortgaged purchases. One investment, residency for the family."
 - **CTA:** "I'll show you Golden-Visa-eligible options for your budget. Message me."
 
-### Reel 4 — "The market, in real numbers" (authority)
-- **HOOK:** "Is UAE real estate still worth it in 2026?"
-- **BODY:** "Official numbers: Abu Dhabi did AED 212 billion in transactions this year, up 57%, with apartment prices up nearly 20%. Dubai momentum is just as strong. This isn't hype — it's government data. The question isn't *if*, it's *where*."
-- **CTA:** "Want a free data report on the area you're eyeing? Just ask."
+### Reel 4 — "The market, in official numbers" (authority)
+- **HOOK:** "What the official numbers say about UAE property in 2026."
+- **BODY:** "Two different stories. Abu Dhabi: AED 221.8 billion of transactions this year, with the apartment price index up 23% in a year. Dubai: AED 682 billion from January to November, which is about 18% lower than the same period last year. A slower Dubai gives buyers more room to compare and negotiate. So the area and the developer matter more than ever."
+- **CTA:** "Tell me the area you're considering and I'll send you the numbers."
+- **Sources:** ADREC dashboard, 28 Dec 2026; Dubai totals from Emarat Al Youm (1 Dec) and Al Khaleej (30 Nov), compiled from DLD data. Re-check before filming.
 
 ### Reel 5 — "Business Bay, branded" (aspirational)
-- **HOOK:** "A Palace-branded home on the Dubai Water Canal."
-- **BODY:** "Avarra by Palace — Emaar's newest Business Bay launch. 1 to 4-bed apartments from AED 2.7M, a 90/10 plan so you pay most of it only on handover. Canal and skyline views, five-star service downstairs."
-- **CTA:** "I'll send you the best units before they go public. WhatsApp me."
+- **HOOK:** "A Palace-branded home in Business Bay."
+- **BODY:** "Avarra by Palace, by Emaar. One to four-bed apartments from AED 2.7 million. The plan is 90/10: ten percent on booking, eighty percent during construction and ten percent on handover, which is planned for 2031. So you spread most of the price over the build, not at the end."
+- **CTA:** "Message me for the units that are still available."
 
 > **Languages:** Film key Reels in Arabic and Russian too (or add AR/RU subtitles). Russian- and
 > Arabic-speaking investors are a huge, under-served audience — and you speak to them directly.

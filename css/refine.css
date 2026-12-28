@@ -121,7 +121,7 @@
 .dev-card__name{ color: var(--ink) !important; }
 .dev-card__pos{
   color:#9a7a3e !important; background:rgba(201,169,110,.12);
-  padding:.32rem .7rem; border-radius:40px; white-space:nowrap;
+  padding:.32rem .7rem; border-radius:14px; white-space:normal; max-width:100%; line-height:1.45;
 }
 /* Toggle becomes a real button */
 .dev-card__toggle{
@@ -269,3 +269,26 @@
   .hero .hero__portrait .hero__stats{ grid-template-columns:1fr !important; max-width:300px !important; }
   .hero .hero__portrait .hero__stats .glass-card--c{ grid-column:auto !important; }
 }
+
+/* ============================================================
+   v84 - Browser QA fixes (28 Dec 2026)
+   ============================================================ */
+/* The footer glow escaped its box and made phones lay out wider than the screen */
+.footer{ position:relative; overflow:hidden; }
+/* The older gradient-text rule was painting over the intended heading colours */
+.section__head .section__title{ background:none !important; -webkit-text-fill-color:currentColor !important; color:var(--ink) !important; }
+.market .section__head .section__title{ color:#fff !important; }
+.hero__stats .glass-card__value{ -webkit-text-fill-color:#16335f !important; }
+.market__chg--plain{ color:rgba(234,240,248,.62); }
+html.rtl .brochure__badge{ left:auto; right:12px; }
+html.rtl .brochure__list li{ padding-left:0; padding-right:1.6rem; }
+html.rtl .brochure__list li::before{ left:auto; right:0; }
+/* Phones do not need a 2600px skyline */
+@media (max-width:768px){
+  .hero__bg{ background-image:
+    linear-gradient(180deg, rgba(255,255,255,.30) 0%, rgba(255,255,255,.04) 34%, rgba(250,247,243,.22) 72%, rgba(250,247,243,.98) 100%),
+    linear-gradient(90deg, rgba(255,255,255,.96) 0%, rgba(255,255,255,.82) 32%, rgba(255,255,255,.30) 60%, rgba(255,255,255,.08) 100%),
+    url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=75&w=1100&auto=format&fit=crop') !important; }
+}
+/* The developer strip is positioned left-to-right by script; RTL left it empty in Arabic */
+html.rtl .trust__marquee, html.rtl .trust__track{ direction:ltr; }

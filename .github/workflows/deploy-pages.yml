@@ -31,10 +31,20 @@ jobs:
         with:
           enablement: true
 
+      - name: Stage public files only (internal notes stay out of the website)
+        run: |
+          mkdir -p _site
+          git archive HEAD | tar -x -C _site
+          rm -rf _site/growth _site/design-system _site/.claude _site/.github _site/README.md
+          # old single-file copy and preview: send visitors to the live homepage
+          for f in mohamed-kamel-website.html preview.html; do
+            echo '<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=/"><link rel="canonical" href="https://mohamedkamel.ae/"><a href="/">mohamedkamel.ae</a>' > _site/$f
+          done
+
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: '.'
+          path: '_site'
 
       - name: Deploy to GitHub Pages
         id: deployment

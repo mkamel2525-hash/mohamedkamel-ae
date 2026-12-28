@@ -1,37 +1,28 @@
 /* ============================================================
-   Motion FX — premium micro-interactions via motion.dev
-   Surgical, conflict-free layer on top of the existing motion
-   stack: spring hover lift + smooth scroll-linked hero depth.
-   Reduced-motion safe. Loaded as an ES module.
+   Motion FX (motion.dev) - spring hover lift + scroll-linked hero.
+   Rule: one script per element. This file is the only writer of
+   .hero__bg transforms; listing/calc cards tilt in anim.js and
+   service/developer cards tilt in main.js, so none appear here.
    ============================================================ */
 import { animate, scroll } from "https://cdn.jsdelivr.net/npm/motion@11.18.2/+esm";
 
-const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-if (!reduce) {
-  /* 1) Spring hover lift — tactile, premium feel (desktop/fine pointers).
-     Applied only to cards that the existing anim.js does NOT already
-     control (dev/service cards keep their 3D tilt), so nothing fights. */
-  const fine = window.matchMedia('(hover:hover) and (pointer:fine)').matches;
-  if (fine) {
-    const lift = document.querySelectorAll('.glass-card, .market__stat, .listing-card, .faq__item, .brochure__visual');
-    lift.forEach((el) => {
-      el.style.willChange = 'transform';
-      el.addEventListener('pointerenter', () =>
-        animate(el, { y: -8, scale: 1.015 }, { type: 'spring', stiffness: 320, damping: 22 }));
-      el.addEventListener('pointerleave', () =>
-        animate(el, { y: 0, scale: 1 }, { type: 'spring', stiffness: 320, damping: 26 }));
+if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  if (window.matchMedia('(hover:hover) and (pointer:fine)').matches) {
+    document.querySelectorAll('.glass-card, .market__stat, .faq__item, .brochure__visual').forEach((el) => {
+      const lift = (to, damping) => {
+        // the reveal transition would smear the spring, so drop transform from it
+        el.style.transition = 'box-shadow .45s ease, border-color .45s ease';
+        animate(el, to, { type: 'spring', stiffness: 320, damping });
+      };
+      el.addEventListener('pointerenter', () => lift({ y: -6, scale: 1.012 }, 22));
+      el.addEventListener('pointerleave', () => lift({ y: 0, scale: 1 }, 26));
     });
   }
 
-  /* 2) Smooth scroll-linked hero depth — a slow parallax + subtle zoom on
-     the skyline as you scroll past the hero. Works on mobile too. */
   const hero = document.querySelector('.hero, .lp-hero');
   const bg = document.querySelector('.hero__bg, .lp-hero__bg');
   if (hero && bg) {
-    scroll(
-      animate(bg, { y: [0, 46], scale: [1.04, 1.09] }, { ease: 'linear' }),
-      { target: hero, offset: ['start start', 'end start'] }
-    );
+    scroll(animate(bg, { y: [0, 46], scale: [1.04, 1.09] }, { ease: 'linear' }),
+      { target: hero, offset: ['start start', 'end start'] });
   }
 }
