@@ -43,6 +43,12 @@
     toggle.setAttribute('aria-expanded', String(open));
   });
   links?.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && links?.classList.contains("is-open")) {
+      closeMenu();
+      toggle?.focus();
+    }
+  });
 
   /* ---------- Scroll reveal ---------- */
   const reveals = document.querySelectorAll('.reveal');
@@ -70,7 +76,7 @@
     const dur = 1800;
     const start = performance.now();
     function tick(now) {
-      const p = Math.min((now - start) / dur, 1);
+      const p = Math.max(0, Math.min((now - start) / dur, 1));
       const eased = 1 - Math.pow(1 - p, 3);
       el.textContent = prefix + Math.round(target * eased) + suffix;
       if (p < 1) requestAnimationFrame(tick);
@@ -551,7 +557,7 @@
     cx += (tx - cx) * 0.08;
     cy += (ty - cy) * 0.08;
     if (portrait) portrait.style.transform =
-      `perspective(1100px) rotateY(${(cx * 10).toFixed(2)}deg) rotateX(${(-cy * 8).toFixed(2)}deg)`;
+      `perspective(1100px) rotateY(${(cx * 5).toFixed(2)}deg) rotateX(${(-cy * 4).toFixed(2)}deg)`;
     cards.forEach((card, i) => {
       const depth = 14 + i * 10;
       card.style.transform =
@@ -796,4 +802,42 @@
     document.getElementById('mortInterest').textContent = aed(m * n - loan);
     document.getElementById('mortResult').hidden = false;
   });
+})();
+
+// Filter the existing cards in place, preserving enquiry links and translations.
+(() => {
+  const bar = document.querySelector('.listing-tools');
+  if (!bar) return;
+  const input = bar.querySelector('input'), select = bar.querySelector('select');
+  const count = bar.querySelector('output');
+  const cards = [...document.querySelectorAll('#listings .listing-card')];
+  const labels = {
+    en: ['Search by building or area', 'Listing type', 'All properties', 'For sale', 'For rent', 'No matches. Try another area.'],
+    ar: ['ابحث باسم المبنى أو المنطقة', 'نوع العرض', 'كل العقارات', 'للبيع', 'للإيجار', 'لا توجد نتائج. جرّب منطقة أخرى.'],
+    ru: ['Поиск по зданию или району', 'Тип сделки', 'Все объекты', 'Продажа', 'Аренда', 'Совпадений нет. Попробуйте другой район.']
+  };
+  function filter() {
+    const query = input.value.trim().toLowerCase();
+    let visible = 0;
+    for (const card of cards) {
+      const text = [...card.querySelectorAll('.listing-card__title,.listing-card__meta')].map(x=>x.textContent).join(' ');
+      const tag = card.querySelector('.listing-card__tag').dataset.i18n;
+      card.hidden = !text.toLowerCase().includes(query) || !tag.endsWith(select.value);
+      if (!card.hidden) visible++;
+    }
+    count.textContent = visible ? visible + ' / ' + cards.length : (labels[document.documentElement.lang] || labels.en)[5];
+  }
+  function translateBar() {
+    const words = labels[document.documentElement.lang] || labels.en;
+    input.placeholder = words[0];
+    input.setAttribute('aria-label', words[0]);
+    select.setAttribute('aria-label', words[1]);
+    [...select.options].forEach((option,i)=>option.textContent = words[i+2]);
+    filter();
+  }
+  document.addEventListener('mk:langchange', translateBar);
+  input.addEventListener('input', filter);
+  select.addEventListener('change', filter);
+  translateBar();
+  bar.hidden = false;
 })();
