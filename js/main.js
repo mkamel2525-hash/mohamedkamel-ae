@@ -623,97 +623,101 @@
     li.addEventListener('click',()=>scrollTo('services'));
     li.addEventListener('keydown',e=>{ if(e.key==='Enter'||e.key===' '){e.preventDefault();scrollTo('services');} });
   });
-  function openDeveloper(label){
-    const cards = document.querySelectorAll('.dev-card[data-dev]');
-    let match = null;
-    const t = label.trim().toLowerCase();
-    cards.forEach(c=>{ const n=(c.dataset.dev||'').toLowerCase(); if(!match && (n.includes(t)||t.includes(n))) match=c; });
-    scrollTo('developers');
-    if(match){
-      document.querySelectorAll('.dev-card.is-open').forEach(c=>{ if(c!==match) c.classList.remove('is-open'); });
-      match.classList.add('is-open');
-      setTimeout(()=>match.scrollIntoView({behavior:'smooth', block:'center'}), 400);
-    }
+  // The gallery links directly to the existing, translated developer profiles.
+  const root = document.querySelector('.showcase');
+  if (!root) return;
+  const stage = root.querySelector('.project-stage');
+  const panels = [...stage.querySelectorAll('button')];
+  const prev = root.querySelector('#projectPrev'), next = root.querySelector('#projectNext');
+  const play = root.querySelector('#projectPlay'), number = root.querySelector('#projectNumber');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  let index = 0, paused = motion.matches, visible = false, hovering = false;
+  let touch, words;
+  const labels = {
+    en:['Featured developers','Signature projects','All developers','Previous project','Next project','Pause','Play','Explore'],
+    ar:['نخبة المطوّرين','مشاريع مميزة','جميع المطوّرين','المشروع السابق','المشروع التالي','إيقاف مؤقت','تشغيل','استكشف'],
+    ru:['Ведущие застройщики','Знаковые проекты','Все застройщики','Предыдущий проект','Следующий проект','Пауза','Продолжить','Подробнее']
+  };
+  const timer = root.querySelector('.project-time i').animate(
+    [{transform:'scaleX(0)'},{transform:'scaleX(1)'}],{duration:5200,fill:'both'});
+  function sync() {
+    play.setAttribute('aria-label',words[paused ? 6 : 5]);
+    play.querySelector('path').setAttribute('d',paused?'M7 4v16l12-8Z':'M8 5v14M16 5v14');
+    if (visible && !paused && !hovering && !document.hidden) timer.play();
+    else timer.pause();
   }
-  document.querySelectorAll('.trust__track span').forEach(s=>{
-    s.addEventListener('click',()=>openDeveloper(s.textContent||''));
+  function display(target) {
+    const n = panels.length;
+    const focused = panels.includes(document.activeElement);
+    index = (target+n)%n;
+    panels.forEach((panel,i)=>{
+      let delta = (i-index+n)%n;
+      if (delta>n/2) delta-=n;
+      panel.dataset.offset=delta;
+      panel.tabIndex=delta===0 ? 0 : -1;
+      panel.setAttribute('aria-hidden',String(delta!==0));
+      panel.setAttribute('aria-label',words[7]+' '+panel.dataset.dev+' · '+panel.querySelector('strong').textContent);
+    });
+    if(focused) panels[index].focus({preventScroll:true});
+    number.textContent=String(index+1).padStart(2,'0');
+    timer.currentTime=0;
+    sync();
+  }
+  function language(){
+    words=labels[document.documentElement.lang]||labels.en;
+    root.querySelector('#galleryKicker').textContent=words[0];
+    root.querySelector('h2').textContent=words[1];
+    root.querySelector('.project-all').textContent=words[2];
+    prev.setAttribute('aria-label',words[3]);
+    next.setAttribute('aria-label',words[4]);
+    display(index);
+  }
+  language();
+  document.addEventListener('mk:langchange',language);
+  timer.onfinish=()=>display(index+1);
+  prev.onclick=()=>display(index-1);
+  next.onclick=()=>display(index+1);
+  play.onclick=()=>{paused=!paused;sync()};
+  motion.addEventListener('change',()=>{paused=motion.matches;sync()});
+  document.addEventListener('visibilitychange',sync);
+  new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()}).observe(root);
+  stage.onpointerenter=e=>{hovering=e.pointerType==='mouse';sync()};
+  stage.onpointerleave=()=>{hovering=false;sync()};
+  root.addEventListener('focusin',e=>{if(e.target.matches(':focus-visible') && e.target!==play){paused=true;sync()}});
+  root.addEventListener('keydown',e=>{
+    if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+      e.preventDefault();display(index+(e.key==='ArrowLeft'?-1:1));
+    }
+  });
+  stage.addEventListener('touchstart',e=>{touch=e.touches[0]}, {passive:true});
+  stage.addEventListener('touchend',e=>{
+    if(!touch) return;
+    const dx=e.changedTouches[0].clientX-touch.clientX;
+    const dy=e.changedTouches[0].clientY-touch.clientY;
+    touch=null;
+    if(Math.abs(dx)>32 && Math.abs(dx)>Math.abs(dy)){
+      if(e.cancelable) e.preventDefault();
+      display(index+(dx<0?1:-1));
+    }
+  },{passive:false});
+  panels.forEach((panel,i)=>panel.onclick=()=>{
+    if(i!==index) return display(i);
+    const card=[...document.querySelectorAll('.dev-card')].find(c=>c.dataset.dev===panel.dataset.dev);
+    if(!card) return scrollTo('developers');
+    document.querySelectorAll('.dev-card.is-open').forEach(c=>c.classList.remove('is-open'));
+    card.classList.add('is-open');
+    card.tabIndex=-1;
+    card.focus({preventScroll:true});
+    // Measure after earlier cards have collapsed, independent of reveal transforms.
+    const align = () => {
+      let top=0;
+      for(let el=card;el;el=el.offsetParent) top+=el.offsetTop;
+      window.scrollTo({top:top-105,behavior:motion.matches?'instant':'smooth'});
+    };
+    if(motion.matches) align();
+    else requestAnimationFrame(align);
   });
 
-  /* ---------- Rock-solid auto + finger-drag developer marquee ----------
-     Single JS-driven loop (no CSS keyframes to fight with). Works with
-     finger on iPad/iPhone: horizontal swipe drags the strip, vertical
-     swipe still scrolls the page (direction-locked + touch-action:pan-y). */
-  (function(){
-    const marquee = document.querySelector('.trust__marquee');
-    const track = marquee && marquee.querySelector('.trust__track');
-    if (!marquee || !track) return;
-
-    // Kill any CSS animation — we drive the motion entirely from JS.
-    track.style.animation = 'none';
-    marquee.classList.add('trust__marquee--drag');
-
-    let half = 0;
-    const measure = () => { half = track.scrollWidth / 2; };  // content duplicated → one set = half
-    measure();
-    window.addEventListener('resize', measure);
-    window.addEventListener('load', measure);
-    setTimeout(measure, 1200);
-    track.querySelectorAll('img').forEach(img => { if (!img.complete) img.addEventListener('load', measure, { once: true }); });
-
-    const SPEED = 34;                 // px / second auto-scroll
-    let offset = 0, prev = 0;
-    let dragging = false, axis = null, startX = 0, startY = 0, startOffset = 0, moved = 0;
-    let paused = false, suppress = false, resumeT;
-
-    const wrap = () => { if (half > 0) { while (offset <= -half) offset += half; while (offset > 0) offset -= half; } };
-    const apply = () => { track.style.transform = 'translate3d(' + offset + 'px,0,0)'; };
-
-    function frame(t){
-      if (!prev) prev = t;
-      const dt = Math.min(0.05, (t - prev) / 1000); prev = t;
-      if (!dragging && !paused) { offset -= SPEED * dt; wrap(); apply(); }
-      requestAnimationFrame(frame);
-    }
-    requestAnimationFrame(frame);
-
-    // Begin a potential drag on any pointer (touch / pen / mouse)
-    marquee.addEventListener('pointerdown', (e) => {
-      dragging = true; axis = null; moved = 0;
-      startX = e.clientX; startY = e.clientY; startOffset = offset;
-      clearTimeout(resumeT); paused = true;               // stop auto while touching
-    });
-
-    // Move on window so the drag survives the finger leaving the bar
-    window.addEventListener('pointermove', (e) => {
-      if (!dragging) return;
-      const dx = e.clientX - startX, dy = e.clientY - startY;
-      if (!axis) {                                        // lock direction on first real movement
-        if (Math.abs(dx) > 5 || Math.abs(dy) > 5) {
-          axis = Math.abs(dx) >= Math.abs(dy) ? 'x' : 'y';
-          if (axis === 'y') { dragging = false; paused = false; return; }  // let the page scroll
-        } else return;
-      }
-      moved = Math.max(moved, Math.abs(dx));
-      offset = startOffset + dx; wrap(); apply();
-      if (e.cancelable) e.preventDefault();               // block rubber-band while dragging horizontally
-    }, { passive: false });
-
-    const end = () => {
-      if (!dragging && axis !== 'y') { paused = false; return; }
-      dragging = false; axis = null;
-      if (moved > 6) { suppress = true; setTimeout(() => { suppress = false; }, 70); }
-      clearTimeout(resumeT); resumeT = setTimeout(() => { paused = false; }, 600);  // resume glide
-    };
-    window.addEventListener('pointerup', end);
-    window.addEventListener('pointercancel', end);
-
-    // A genuine swipe shouldn't also open a developer card
-    marquee.addEventListener('click', (e) => { if (suppress) { e.stopPropagation(); e.preventDefault(); } }, true);
-
-    // Desktop: pause on hover, resume on leave
-    marquee.addEventListener('mouseenter', () => { if (!dragging) paused = true; });
-    marquee.addEventListener('mouseleave', () => { if (!dragging) paused = false; });
-  })();
 })();
 
 /* ============================================================
