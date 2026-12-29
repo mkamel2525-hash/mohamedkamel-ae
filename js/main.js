@@ -138,6 +138,7 @@
   const developers = [
     { name: 'Emaar', pos: 'Master Developer', positioning: 'The benchmark for iconic, large-scale destinations.', community: 'Downtown Dubai, Dubai Hills, Dubai Creek Harbour.', thesis: 'Blue-chip stability with consistent capital appreciation and liquidity.',
       launches: [
+        {n:'Valia', a:'Dubai Creek Harbour', t:'Apartments', price:'On request'},
         {n:'Avarra by Palace', a:'Business Bay', t:'1–4 BR apartments & 6 BR penthouses', price:'From AED 2.7M', plan:'90/10', ho:'Q2 2031', details:['Plan: 10% on booking · 80% during construction · 10% on handover', 'Palace-branded residences by Emaar in Business Bay', 'Sizes ~828–4,226 sq ft']},
         {n:'The Heights Country Club & Wellness', a:'Dubai South / Expo corridor', t:'3–5 BR villas', price:'From AED 6.76M', plan:'10/70/20', ho:'2030', details:['Plan: 10% on booking · 70% during construction · 20% on handover', 'Price shown is for the Salva villas', 'Wellness-led community with a country club']},
         {n:'Address Residences at Dubai Creek Harbour', a:'Dubai Creek Harbour', t:'1–3 BR branded apartments & townhouses', price:'From AED 2.0M', plan:'80/20', ho:'Q1 2029', details:['Plan: 10% on booking · 70% during construction · 20% on handover', 'Address-branded, hotel-serviced residences', 'Ask Mohamed for the units still available']},
@@ -634,9 +635,9 @@
   let index = 0, paused = motion.matches, visible = false, hovering = false;
   let touch, words;
   const labels = {
-    en:['Featured developers','Signature projects','All developers','Previous project','Next project','Pause','Play','Explore'],
-    ar:['نخبة المطوّرين','مشاريع مميزة','جميع المطوّرين','المشروع السابق','المشروع التالي','إيقاف مؤقت','تشغيل','استكشف'],
-    ru:['Ведущие застройщики','Знаковые проекты','Все застройщики','Предыдущий проект','Следующий проект','Пауза','Продолжить','Подробнее']
+    en:['Off-plan · Project renderings','Recent launches','All developers','Previous project','Next project','Pause','Play','Explore'],
+    ar:['على المخطط · صور توضيحية','مشاريع طُرحت مؤخراً','جميع المطوّرين','المشروع السابق','المشروع التالي','إيقاف مؤقت','تشغيل','استكشف'],
+    ru:['Визуализации проектов','Новые проекты','Все застройщики','Предыдущий проект','Следующий проект','Пауза','Продолжить','Подробнее']
   };
   const timer = root.querySelector('.project-time i').animate(
     [{transform:'scaleX(0)'},{transform:'scaleX(1)'}],{duration:5200,fill:'both'});

@@ -65,3 +65,11 @@ html.rtl #galleryTitle,html.rtl #galleryKicker,html.rtl .project-all {letter-spa
   .project-panel[data-offset="0"] img {transform:none}
 }
 #developers .dev-card:not(.is-open) .dev-card__body {transition-duration:0s}
+
+.project-panel[data-dev="Emaar"] img {object-position:91% center}
+.project-panel[data-dev="Aldar"] img {object-position:41% center}
+@media(max-width:480px){
+  #galleryKicker {letter-spacing:.13em;font-size:9px}
+  #galleryKicker:before,#galleryKicker:after {width:16px;margin-inline:8px}
+  .project-panel[data-dev="Meraas"] strong {font-size:clamp(23px,6.6vw,30px)}
+}
